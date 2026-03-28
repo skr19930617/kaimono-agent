@@ -1,0 +1,5820 @@
+[
+  {
+    "product_id": "豊富牛乳 サロベツ牛乳1000ml",
+    "display_name": "サロベツ牛乳1000ml",
+    "brand": "豊富牛乳",
+    "category": "乳製品",
+    "typical_weight": "1000ml",
+    "raw_names": [
+      "豊富牛乳サロベツ牛乳1000ml[外税8%]"
+    ],
+    "purchase_count": 19,
+    "total_quantity": 37,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2026-03-20",
+    "avg_price": 486,
+    "min_price": 248,
+    "max_price": 744,
+    "avg_purchase_interval_days": 24.2
+  },
+  {
+    "product_id": "サニーレタス1株",
+    "display_name": "サニーレタス1株",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[兵庫県産]サニーレタス1株[外税8%]",
+      "[福岡県産]サニーレタス1株[外税8%]",
+      "[長野県産]サニーレタス1株[外税8%]"
+    ],
+    "purchase_count": 11,
+    "total_quantity": 11,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2026-01-08",
+    "avg_price": 186,
+    "min_price": 100,
+    "max_price": 258,
+    "avg_purchase_interval_days": 35.0
+  },
+  {
+    "product_id": "センタン クランチシュガーコーン5コ入",
+    "display_name": "クランチシュガーコーン5コ入",
+    "brand": "センタン",
+    "category": "お菓子",
+    "typical_weight": "5コ入",
+    "raw_names": [
+      "センタンクランチシュガーコーン5コ入[外税8%]"
+    ],
+    "purchase_count": 10,
+    "total_quantity": 10,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-05-23",
+    "avg_price": 199,
+    "min_price": 199,
+    "max_price": 199,
+    "avg_purchase_interval_days": 14.9
+  },
+  {
+    "product_id": "きよらか鶏の白たまご1パック(10コ入)",
+    "display_name": "きよらか鶏の白たまご1パック(10コ入)",
+    "brand": null,
+    "category": "卵",
+    "typical_weight": "10コ入",
+    "raw_names": [
+      "きよらか鶏の白たまご1パック(10コ入)[外税8%]"
+    ],
+    "purchase_count": 9,
+    "total_quantity": 9,
+    "first_purchased": "2025-02-03",
+    "last_purchased": "2026-03-09",
+    "avg_price": 289,
+    "min_price": 278,
+    "max_price": 298,
+    "avg_purchase_interval_days": 49.9
+  },
+  {
+    "product_id": "やまざき 串だんごたれ3本入",
+    "display_name": "串だんごたれ3本入",
+    "brand": "やまざき",
+    "category": "お菓子",
+    "typical_weight": "3本入",
+    "raw_names": [
+      "やまざき串だんごたれ3本入[外税8%]"
+    ],
+    "purchase_count": 9,
+    "total_quantity": 9,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2026-03-20",
+    "avg_price": 111,
+    "min_price": 99,
+    "max_price": 119,
+    "avg_purchase_interval_days": 54.4
+  },
+  {
+    "product_id": "スマイルライフ とろ〜りなめらかヨーグルト68g×4",
+    "display_name": "とろ〜りなめらかヨーグルト68g×4",
+    "brand": "スマイルライフ",
+    "category": "乳製品",
+    "typical_weight": "68g×4",
+    "raw_names": [
+      "スマイルライフとろ〜りなめらかヨーグルト68g×4[外税8%]"
+    ],
+    "purchase_count": 9,
+    "total_quantity": 9,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-06-02",
+    "avg_price": 124,
+    "min_price": 118,
+    "max_price": 129,
+    "avg_purchase_interval_days": 18.0
+  },
+  {
+    "product_id": "静岡産他チンゲン菜1袋",
+    "display_name": "静岡産他チンゲン菜1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "静岡産他チンゲン菜1袋[外税8%]"
+    ],
+    "purchase_count": 9,
+    "total_quantity": 12,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2026-03-20",
+    "avg_price": 175,
+    "min_price": 138,
+    "max_price": 276,
+    "avg_purchase_interval_days": 52.6
+  },
+  {
+    "product_id": "大根1本",
+    "display_name": "大根1本",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[千葉県産]大根1本[外税8%]",
+      "[神奈川県産]大根1本[外税8%]",
+      "[長崎県産]大根1本[外税8%]"
+    ],
+    "purchase_count": 8,
+    "total_quantity": 8,
+    "first_purchased": "2025-02-26",
+    "last_purchased": "2026-02-24",
+    "avg_price": 227,
+    "min_price": 158,
+    "max_price": 298,
+    "avg_purchase_interval_days": 51.9
+  },
+  {
+    "product_id": "岐阜産他ほうれん草1袋",
+    "display_name": "岐阜産他ほうれん草1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "岐阜産他ほうれん草1袋[外税8%]"
+    ],
+    "purchase_count": 8,
+    "total_quantity": 9,
+    "first_purchased": "2025-03-20",
+    "last_purchased": "2026-03-14",
+    "avg_price": 220,
+    "min_price": 158,
+    "max_price": 396,
+    "avg_purchase_interval_days": 51.3
+  },
+  {
+    "product_id": "永谷園 生みそタイプあさげ10食入",
+    "display_name": "生みそタイプあさげ10食入",
+    "brand": "永谷園",
+    "category": "インスタント・レトルト",
+    "typical_weight": "10食入",
+    "raw_names": [
+      "永谷園生みそタイプあさげ10食入[外税8%]"
+    ],
+    "purchase_count": 8,
+    "total_quantity": 10,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2026-03-09",
+    "avg_price": 305,
+    "min_price": 199,
+    "max_price": 416,
+    "avg_purchase_interval_days": 56.4
+  },
+  {
+    "product_id": "福岡産他小松菜1袋",
+    "display_name": "福岡産他小松菜1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "福岡産他小松菜1袋[外税8%]"
+    ],
+    "purchase_count": 8,
+    "total_quantity": 9,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-12-01",
+    "avg_price": 158,
+    "min_price": 98,
+    "max_price": 316,
+    "avg_purchase_interval_days": 44.6
+  },
+  {
+    "product_id": "スマイルライフ 100%果汁アップル1000ml",
+    "display_name": "100%果汁アップル1000ml",
+    "brand": "スマイルライフ",
+    "category": "飲料",
+    "typical_weight": "1000ml",
+    "raw_names": [
+      "スマイルライフ100%果汁アップル1000ml[外税8%]"
+    ],
+    "purchase_count": 7,
+    "total_quantity": 7,
+    "first_purchased": "2025-02-21",
+    "last_purchased": "2025-11-21",
+    "avg_price": 196,
+    "min_price": 188,
+    "max_price": 199,
+    "avg_purchase_interval_days": 45.5
+  },
+  {
+    "product_id": "国内産若どり手羽元440g",
+    "display_name": "国内産若どり手羽元440g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "440g",
+    "raw_names": [
+      "国内産若どり手羽元440g(100g当たり78円)[外税8%]",
+      "国内産若どり手羽元440g(100g当たり88円)[外税8%]"
+    ],
+    "purchase_count": 7,
+    "total_quantity": 7,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-10-16",
+    "avg_price": 362,
+    "min_price": 343,
+    "max_price": 387,
+    "avg_purchase_interval_days": 44.3
+  },
+  {
+    "product_id": "国内産若どり手羽元８８０ｇ",
+    "display_name": "国内産若どり手羽元８８０ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "国内産若どり手羽元８８０ｇ[外税8%]"
+    ],
+    "purchase_count": 7,
+    "total_quantity": 7,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2026-03-14",
+    "avg_price": 786,
+    "min_price": 647,
+    "max_price": 860,
+    "avg_purchase_interval_days": 22.5
+  },
+  {
+    "product_id": "新潟県産無洗米こしひかり5kg",
+    "display_name": "新潟県産無洗米こしひかり5kg",
+    "brand": null,
+    "category": "米・穀類",
+    "typical_weight": "5kg",
+    "raw_names": [
+      "新潟県産無洗米こしひかり5kg[外税8%]"
+    ],
+    "purchase_count": 7,
+    "total_quantity": 7,
+    "first_purchased": "2025-02-26",
+    "last_purchased": "2026-02-24",
+    "avg_price": 4880,
+    "min_price": 3980,
+    "max_price": 5080,
+    "avg_purchase_interval_days": 60.5
+  },
+  {
+    "product_id": "日清 台湾まぜそば1人前",
+    "display_name": "台湾まぜそば1人前",
+    "brand": "日清",
+    "category": "麺類",
+    "typical_weight": null,
+    "raw_names": [
+      "日清台湾まぜそば1人前[外税8%]"
+    ],
+    "purchase_count": 7,
+    "total_quantity": 9,
+    "first_purchased": "2025-04-17",
+    "last_purchased": "2026-02-10",
+    "avg_price": 322,
+    "min_price": 208,
+    "max_price": 834,
+    "avg_purchase_interval_days": 49.8
+  },
+  {
+    "product_id": "高知産他なす3本入1袋",
+    "display_name": "高知産他なす3本入1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": "3本入",
+    "raw_names": [
+      "高知産他なす3本入1袋[外税8%]"
+    ],
+    "purchase_count": 7,
+    "total_quantity": 9,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2026-03-09",
+    "avg_price": 272,
+    "min_price": 198,
+    "max_price": 516,
+    "avg_purchase_interval_days": 65.8
+  },
+  {
+    "product_id": "スマイルライフ 100%果汁オレンジ1000ml",
+    "display_name": "100%果汁オレンジ1000ml",
+    "brand": "スマイルライフ",
+    "category": "飲料",
+    "typical_weight": "1000ml",
+    "raw_names": [
+      "スマイルライフ100%果汁オレンジ1000ml[外税8%]"
+    ],
+    "purchase_count": 6,
+    "total_quantity": 6,
+    "first_purchased": "2025-01-31",
+    "last_purchased": "2025-05-23",
+    "avg_price": 216,
+    "min_price": 199,
+    "max_price": 298,
+    "avg_purchase_interval_days": 22.4
+  },
+  {
+    "product_id": "スマイルライフ あじわい牛乳1000ml",
+    "display_name": "あじわい牛乳1000ml",
+    "brand": "スマイルライフ",
+    "category": "乳製品",
+    "typical_weight": "1000ml",
+    "raw_names": [
+      "スマイルライフあじわい牛乳1000ml[外税8%]"
+    ],
+    "purchase_count": 6,
+    "total_quantity": 7,
+    "first_purchased": "2025-02-03",
+    "last_purchased": "2025-11-13",
+    "avg_price": 258,
+    "min_price": 218,
+    "max_price": 436,
+    "avg_purchase_interval_days": 56.6
+  },
+  {
+    "product_id": "スマイルライフ だし入りみそ750g",
+    "display_name": "だし入りみそ750g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "750g",
+    "raw_names": [
+      "スマイルライフだし入りみそ750g[外税8%]"
+    ],
+    "purchase_count": 6,
+    "total_quantity": 6,
+    "first_purchased": "2025-02-03",
+    "last_purchased": "2026-02-20",
+    "avg_price": 238,
+    "min_price": 238,
+    "max_price": 238,
+    "avg_purchase_interval_days": 76.4
+  },
+  {
+    "product_id": "北海道産大正メークイン【Mサイズ】1袋",
+    "display_name": "北海道産大正メークイン【Mサイズ】1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "北海道産大正メークイン【Mサイズ】1袋[外税8%]"
+    ],
+    "purchase_count": 6,
+    "total_quantity": 6,
+    "first_purchased": "2025-03-10",
+    "last_purchased": "2026-03-09",
+    "avg_price": 278,
+    "min_price": 258,
+    "max_price": 298,
+    "avg_purchase_interval_days": 72.8
+  },
+  {
+    "product_id": "味覚糖 おさつどきっプレーン65g",
+    "display_name": "おさつどきっプレーン65g",
+    "brand": "味覚糖",
+    "category": "お菓子",
+    "typical_weight": "65g",
+    "raw_names": [
+      "味覚糖おさつどきっプレーン65g[外税8%]"
+    ],
+    "purchase_count": 6,
+    "total_quantity": 9,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2026-03-14",
+    "avg_price": 170,
+    "min_price": 108,
+    "max_price": 216,
+    "avg_purchase_interval_days": 83.0
+  },
+  {
+    "product_id": "徳島産他洋にんじん【3本】1袋",
+    "display_name": "徳島産他洋にんじん【3本】1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "徳島産他洋にんじん【3本】1袋[外税8%]"
+    ],
+    "purchase_count": 6,
+    "total_quantity": 6,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-05-04",
+    "avg_price": 248,
+    "min_price": 198,
+    "max_price": 258,
+    "avg_purchase_interval_days": 23.0
+  },
+  {
+    "product_id": "おかめ納豆 まろやか旨味45g×3",
+    "display_name": "まろやか旨味45g×3",
+    "brand": "おかめ納豆",
+    "category": "豆腐・大豆製品",
+    "typical_weight": "45g×3",
+    "raw_names": [
+      "おかめ納豆まろやか旨味45g×3[外税8%]"
+    ],
+    "purchase_count": 5,
+    "total_quantity": 5,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-04-17",
+    "avg_price": 103,
+    "min_price": 99,
+    "max_price": 119,
+    "avg_purchase_interval_days": 24.5
+  },
+  {
+    "product_id": "キンレイ お水がいらない天下一品1食入",
+    "display_name": "お水がいらない天下一品1食入",
+    "brand": "キンレイ",
+    "category": "インスタント・レトルト",
+    "typical_weight": "1食入",
+    "raw_names": [
+      "キンレイお水がいらない天下一品1食入[外税8%]"
+    ],
+    "purchase_count": 5,
+    "total_quantity": 5,
+    "first_purchased": "2025-04-17",
+    "last_purchased": "2026-03-20",
+    "avg_price": 336,
+    "min_price": 298,
+    "max_price": 398,
+    "avg_purchase_interval_days": 84.2
+  },
+  {
+    "product_id": "スマイルライフ 絹とうふ150g×3",
+    "display_name": "絹とうふ150g×3",
+    "brand": "スマイルライフ",
+    "category": "豆腐・大豆製品",
+    "typical_weight": "150g×3",
+    "raw_names": [
+      "スマイルライフ絹とうふ150g×3[外税8%]"
+    ],
+    "purchase_count": 5,
+    "total_quantity": 5,
+    "first_purchased": "2025-03-28",
+    "last_purchased": "2026-03-20",
+    "avg_price": 91,
+    "min_price": 89,
+    "max_price": 98,
+    "avg_purchase_interval_days": 89.2
+  },
+  {
+    "product_id": "チリ産骨取り銀鮭(解凍・養殖・加熱用)3切1パック",
+    "display_name": "チリ産骨取り銀鮭(解凍・養殖・加熱用)3切1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "チリ産骨取り銀鮭(解凍・養殖・加熱用)3切1パック[外税8%]"
+    ],
+    "purchase_count": 5,
+    "total_quantity": 6,
+    "first_purchased": "2026-02-07",
+    "last_purchased": "2026-03-20",
+    "avg_price": 775,
+    "min_price": 625,
+    "max_price": 1250,
+    "avg_purchase_interval_days": 10.2
+  },
+  {
+    "product_id": "ブロッコリー1株",
+    "display_name": "ブロッコリー1株",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[徳島県産]ブロッコリー1株[外税8%]",
+      "[鹿児島県産]ブロッコリー1株[外税8%]"
+    ],
+    "purchase_count": 5,
+    "total_quantity": 5,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2026-03-20",
+    "avg_price": 210,
+    "min_price": 198,
+    "max_price": 258,
+    "avg_purchase_interval_days": 75.2
+  },
+  {
+    "product_id": "切大根（頭）1/2本",
+    "display_name": "切大根（頭）1/2本",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[北海道産]切大根（頭）1/2本[外税8%]",
+      "[長崎県産]切大根（頭）1/2本[外税8%]"
+    ],
+    "purchase_count": 5,
+    "total_quantity": 5,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2026-02-20",
+    "avg_price": 132,
+    "min_price": 100,
+    "max_price": 158,
+    "avg_purchase_interval_days": 101.8
+  },
+  {
+    "product_id": "味の素 具だくさんエビピラフ450g",
+    "display_name": "具だくさんエビピラフ450g",
+    "brand": "味の素",
+    "category": "冷凍食品",
+    "typical_weight": "450g",
+    "raw_names": [
+      "味の素具だくさんエビピラフ450g[外税8%]"
+    ],
+    "purchase_count": 5,
+    "total_quantity": 5,
+    "first_purchased": "2025-02-26",
+    "last_purchased": "2025-12-01",
+    "avg_price": 368,
+    "min_price": 328,
+    "max_price": 398,
+    "avg_purchase_interval_days": 69.5
+  },
+  {
+    "product_id": "国内産若どりむね肉2枚590g",
+    "display_name": "国内産若どりむね肉2枚590g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "590g",
+    "raw_names": [
+      "国内産若どりむね肉2枚590g(100g当たり59円)[外税8%]",
+      "国内産若どりむね肉2枚590g(100g当たり88円)[外税8%]"
+    ],
+    "purchase_count": 5,
+    "total_quantity": 5,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-03-10",
+    "avg_price": 451,
+    "min_price": 348,
+    "max_price": 519,
+    "avg_purchase_interval_days": 15.0
+  },
+  {
+    "product_id": "日清 もちっと生パスタ牛挽肉とまいたけのクリーミーボロネーゼ1人前",
+    "display_name": "もちっと生パスタ牛挽肉とまいたけのクリーミーボロネーゼ1人前",
+    "brand": "日清",
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "日清もちっと生パスタ牛挽肉とまいたけのクリーミーボロネーゼ1人前[外税8%]"
+    ],
+    "purchase_count": 5,
+    "total_quantity": 6,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2026-02-24",
+    "avg_price": 282,
+    "min_price": 199,
+    "max_price": 398,
+    "avg_purchase_interval_days": 93.8
+  },
+  {
+    "product_id": "長崎産他洋にんじん【3本】1袋",
+    "display_name": "長崎産他洋にんじん【3本】1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "長崎産他洋にんじん【3本】1袋[外税8%]"
+    ],
+    "purchase_count": 5,
+    "total_quantity": 5,
+    "first_purchased": "2026-01-31",
+    "last_purchased": "2026-03-20",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": 12.0
+  },
+  {
+    "product_id": "高知産他なす【適量】1袋",
+    "display_name": "高知産他なす【適量】1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "高知産他なす【適量】1袋[外税8%]"
+    ],
+    "purchase_count": 5,
+    "total_quantity": 5,
+    "first_purchased": "2025-01-31",
+    "last_purchased": "2026-02-20",
+    "avg_price": 166,
+    "min_price": 158,
+    "max_price": 198,
+    "avg_purchase_interval_days": 96.2
+  },
+  {
+    "product_id": "くらしモアさぬき丸一製麺本場熟成さぬきうどん5食入",
+    "display_name": "くらしモアさぬき丸一製麺本場熟成さぬきうどん5食入",
+    "brand": null,
+    "category": "麺類",
+    "typical_weight": "5食入",
+    "raw_names": [
+      "くらしモアさぬき丸一製麺本場熟成さぬきうどん5食入[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 4,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-11-21",
+    "avg_price": 258,
+    "min_price": 258,
+    "max_price": 258,
+    "avg_purchase_interval_days": 100.7
+  },
+  {
+    "product_id": "はくさい1/2切",
+    "display_name": "はくさい1/2切",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[徳島県産]はくさい1/2切[外税8%]",
+      "[茨城県産]はくさい1/2切[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 4,
+    "first_purchased": "2025-11-13",
+    "last_purchased": "2026-02-10",
+    "avg_price": 252,
+    "min_price": 190,
+    "max_price": 300,
+    "avg_purchase_interval_days": 29.7
+  },
+  {
+    "product_id": "アメリカ産豚肉ロース「極」うす切り190g",
+    "display_name": "アメリカ産豚肉ロース「極」うす切り190g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "190g",
+    "raw_names": [
+      "アメリカ産豚肉ロース「極」うす切り190g(100g当たり158円)[外税8%]",
+      "アメリカ産豚肉ロース「極」うす切り190g(100g当たり188円)[外税8%]",
+      "アメリカ産豚肉ロース「極」うす切り190g(100g当たり198円)[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 5,
+    "first_purchased": "2025-02-21",
+    "last_purchased": "2025-06-02",
+    "avg_price": 427,
+    "min_price": 300,
+    "max_price": 752,
+    "avg_purchase_interval_days": 33.7
+  },
+  {
+    "product_id": "キャベツ1玉",
+    "display_name": "キャベツ1玉",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[愛知県産]キャベツ1玉[外税8%]",
+      "[群馬県産]キャベツ1玉[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 4,
+    "first_purchased": "2025-05-18",
+    "last_purchased": "2026-01-31",
+    "avg_price": 188,
+    "min_price": 158,
+    "max_price": 198,
+    "avg_purchase_interval_days": 86.0
+  },
+  {
+    "product_id": "スターセレクト かにかま12本入",
+    "display_name": "かにかま12本入",
+    "brand": "スターセレクト",
+    "category": "魚介類",
+    "typical_weight": "12本入",
+    "raw_names": [
+      "スターセレクトかにかま12本入[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 5,
+    "first_purchased": "2025-02-26",
+    "last_purchased": "2026-02-07",
+    "avg_price": 124,
+    "min_price": 99,
+    "max_price": 198,
+    "avg_purchase_interval_days": 115.3
+  },
+  {
+    "product_id": "スマイルライフ あく抜き不要板こんにゃく250g",
+    "display_name": "あく抜き不要板こんにゃく250g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "250g",
+    "raw_names": [
+      "スマイルライフあく抜き不要板こんにゃく250g[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 6,
+    "first_purchased": "2025-10-16",
+    "last_purchased": "2025-12-01",
+    "avg_price": 134,
+    "min_price": 89,
+    "max_price": 178,
+    "avg_purchase_interval_days": 15.3
+  },
+  {
+    "product_id": "スマイルライフ うすあげ2枚入",
+    "display_name": "うすあげ2枚入",
+    "brand": "スマイルライフ",
+    "category": "豆腐・大豆製品",
+    "typical_weight": "2枚入",
+    "raw_names": [
+      "スマイルライフうすあげ2枚入[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 4,
+    "first_purchased": "2026-02-10",
+    "last_purchased": "2026-03-20",
+    "avg_price": 88,
+    "min_price": 88,
+    "max_price": 89,
+    "avg_purchase_interval_days": 12.7
+  },
+  {
+    "product_id": "フィリピン産スターセレクトバナナ1パック",
+    "display_name": "フィリピン産スターセレクトバナナ1パック",
+    "brand": null,
+    "category": "果物",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "フィリピン産スターセレクトバナナ1パック[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 4,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-10-16",
+    "avg_price": 158,
+    "min_price": 158,
+    "max_price": 158,
+    "avg_purchase_interval_days": 93.3
+  },
+  {
+    "product_id": "味の素 かつおとこんぶのあわせだし24袋",
+    "display_name": "かつおとこんぶのあわせだし24袋",
+    "brand": "味の素",
+    "category": "魚介類",
+    "typical_weight": null,
+    "raw_names": [
+      "味の素かつおとこんぶのあわせだし24袋[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 5,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2026-02-10",
+    "avg_price": 392,
+    "min_price": 298,
+    "max_price": 516,
+    "avg_purchase_interval_days": 120.3
+  },
+  {
+    "product_id": "国内産若どりむね挽肉（解凍）２４０ｇ",
+    "display_name": "国内産若どりむね挽肉（解凍）２４０ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "国内産若どりむね挽肉（解凍）２４０ｇ[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 4,
+    "first_purchased": "2025-11-13",
+    "last_purchased": "2026-03-20",
+    "avg_price": 315,
+    "min_price": 277,
+    "max_price": 332,
+    "avg_purchase_interval_days": 42.3
+  },
+  {
+    "product_id": "国内産若どりもも肉2枚500g",
+    "display_name": "国内産若どりもも肉2枚500g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "500g",
+    "raw_names": [
+      "国内産若どりもも肉2枚500g(100g当たり108円)[外税8%]",
+      "国内産若どりもも肉2枚500g(100g当たり148円)[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 4,
+    "first_purchased": "2025-06-02",
+    "last_purchased": "2025-11-13",
+    "avg_price": 690,
+    "min_price": 540,
+    "max_price": 740,
+    "avg_purchase_interval_days": 54.7
+  },
+  {
+    "product_id": "国内産豚肉バラうす切り１００ｇ",
+    "display_name": "国内産豚肉バラうす切り１００ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "国内産豚肉バラうす切り１００ｇ[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 4,
+    "first_purchased": "2026-01-31",
+    "last_purchased": "2026-03-20",
+    "avg_price": 326,
+    "min_price": 294,
+    "max_price": 342,
+    "avg_purchase_interval_days": 16.0
+  },
+  {
+    "product_id": "国内産豚肉肩ロースカツ・ステーキ用2枚180g",
+    "display_name": "国内産豚肉肩ロースカツ・ステーキ用2枚180g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "180g",
+    "raw_names": [
+      "国内産豚肉肩ロースカツ・ステーキ用2枚180g(100g当たり278円)[外税8%]",
+      "国内産豚肉肩ロースカツ・ステーキ用2枚180g(100g当たり298円)[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 4,
+    "first_purchased": "2025-01-31",
+    "last_purchased": "2025-05-23",
+    "avg_price": 509,
+    "min_price": 500,
+    "max_price": 536,
+    "avg_purchase_interval_days": 37.3
+  },
+  {
+    "product_id": "大分産他ピーマン1袋",
+    "display_name": "大分産他ピーマン1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "大分産他ピーマン1袋[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 4,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2026-03-09",
+    "avg_price": 158,
+    "min_price": 158,
+    "max_price": 158,
+    "avg_purchase_interval_days": 43.3
+  },
+  {
+    "product_id": "永谷園 赤だしみそ汁4袋入",
+    "display_name": "赤だしみそ汁4袋入",
+    "brand": "永谷園",
+    "category": "調味料",
+    "typical_weight": "4袋入",
+    "raw_names": [
+      "永谷園赤だしみそ汁4袋入[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 4,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2026-01-31",
+    "avg_price": 118,
+    "min_price": 118,
+    "max_price": 118,
+    "avg_purchase_interval_days": 124.3
+  },
+  {
+    "product_id": "青森・北海道産他洋にんじん【3本】1袋",
+    "display_name": "青森・北海道産他洋にんじん【3本】1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "青森・北海道産他洋にんじん【3本】1袋[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 4,
+    "first_purchased": "2025-09-26",
+    "last_purchased": "2025-11-21",
+    "avg_price": 228,
+    "min_price": 198,
+    "max_price": 258,
+    "avg_purchase_interval_days": 18.7
+  },
+  {
+    "product_id": "鮮鼓堂無着色塩たらこ(切子)125g入1パック",
+    "display_name": "鮮鼓堂無着色塩たらこ(切子)125g入1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "125g",
+    "raw_names": [
+      "鮮鼓堂無着色塩たらこ(切子)125g入1パック[外税8%]"
+    ],
+    "purchase_count": 4,
+    "total_quantity": 5,
+    "first_purchased": "2025-05-04",
+    "last_purchased": "2026-03-20",
+    "avg_price": 465,
+    "min_price": 372,
+    "max_price": 744,
+    "avg_purchase_interval_days": 106.7
+  },
+  {
+    "product_id": "きゅうり1本",
+    "display_name": "きゅうり1本",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[宮崎県産]きゅうり1本[外税8%]",
+      "[徳島県産]きゅうり1本[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-02-26",
+    "avg_price": 76,
+    "min_price": 69,
+    "max_price": 79,
+    "avg_purchase_interval_days": 17.0
+  },
+  {
+    "product_id": "オハヨー 新鮮卵のこんがり焼プリン68g×4",
+    "display_name": "新鮮卵のこんがり焼プリン68g×4",
+    "brand": "オハヨー",
+    "category": "卵",
+    "typical_weight": "68g×4",
+    "raw_names": [
+      "オハヨー新鮮卵のこんがり焼プリン68g×4[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2026-03-09",
+    "last_purchased": "2026-03-20",
+    "avg_price": 268,
+    "min_price": 268,
+    "max_price": 268,
+    "avg_purchase_interval_days": 5.5
+  },
+  {
+    "product_id": "グリコ BifiXヨーグルトほんのり甘い加糖375g",
+    "display_name": "BifiXヨーグルトほんのり甘い加糖375g",
+    "brand": "グリコ",
+    "category": "乳製品",
+    "typical_weight": "375g",
+    "raw_names": [
+      "グリコBifiXヨーグルトほんのり甘い加糖375g[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 5,
+    "first_purchased": "2025-09-26",
+    "last_purchased": "2025-11-21",
+    "avg_price": 242,
+    "min_price": 149,
+    "max_price": 298,
+    "avg_purchase_interval_days": 28.0
+  },
+  {
+    "product_id": "スターセレクト きざみオクラ300g",
+    "display_name": "きざみオクラ300g",
+    "brand": "スターセレクト",
+    "category": "野菜",
+    "typical_weight": "300g",
+    "raw_names": [
+      "スターセレクトきざみオクラ300g[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-10-16",
+    "avg_price": 328,
+    "min_price": 328,
+    "max_price": 328,
+    "avg_purchase_interval_days": 133.0
+  },
+  {
+    "product_id": "スマイルライフ ジューシー餃子12コ入",
+    "display_name": "ジューシー餃子12コ入",
+    "brand": "スマイルライフ",
+    "category": "冷凍食品",
+    "typical_weight": "12コ入",
+    "raw_names": [
+      "スマイルライフジューシー餃子12コ入[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-03-04",
+    "avg_price": 158,
+    "min_price": 158,
+    "max_price": 158,
+    "avg_purchase_interval_days": 12.5
+  },
+  {
+    "product_id": "スマイルライフ ポテトチップスうすしお味60g",
+    "display_name": "ポテトチップスうすしお味60g",
+    "brand": "スマイルライフ",
+    "category": "お菓子",
+    "typical_weight": "60g",
+    "raw_names": [
+      "スマイルライフポテトチップスうすしお味60g[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 4,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-02-26",
+    "avg_price": 129,
+    "min_price": 89,
+    "max_price": 198,
+    "avg_purchase_interval_days": 24.0
+  },
+  {
+    "product_id": "スマイルライフ 北海道プレーンヨーグルト400g",
+    "display_name": "北海道プレーンヨーグルト400g",
+    "brand": "スマイルライフ",
+    "category": "乳製品",
+    "typical_weight": "400g",
+    "raw_names": [
+      "スマイルライフ北海道プレーンヨーグルト400g[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 4,
+    "first_purchased": "2025-11-21",
+    "last_purchased": "2026-01-31",
+    "avg_price": 159,
+    "min_price": 119,
+    "max_price": 238,
+    "avg_purchase_interval_days": 35.5
+  },
+  {
+    "product_id": "スマイルライフ 塩たらこ(切子)120g入1パック",
+    "display_name": "塩たらこ(切子)120g入1パック",
+    "brand": "スマイルライフ",
+    "category": "魚介類",
+    "typical_weight": "120g",
+    "raw_names": [
+      "スマイルライフ塩たらこ(切子)120g入1パック[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2026-02-07",
+    "avg_price": 398,
+    "min_price": 398,
+    "max_price": 398,
+    "avg_purchase_interval_days": 50.0
+  },
+  {
+    "product_id": "スマイルライフ 粒入りコーンクリームスープ8袋",
+    "display_name": "粒入りコーンクリームスープ8袋",
+    "brand": "スマイルライフ",
+    "category": "インスタント・レトルト",
+    "typical_weight": null,
+    "raw_names": [
+      "スマイルライフ粒入りコーンクリームスープ8袋[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2026-01-31",
+    "last_purchased": "2026-03-14",
+    "avg_price": 188,
+    "min_price": 188,
+    "max_price": 188,
+    "avg_purchase_interval_days": 21.0
+  },
+  {
+    "product_id": "スマイルライフ 絹厚あげ4コ入",
+    "display_name": "絹厚あげ4コ入",
+    "brand": "スマイルライフ",
+    "category": "豆腐・大豆製品",
+    "typical_weight": "4コ入",
+    "raw_names": [
+      "スマイルライフ絹厚あげ4コ入[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-03-10",
+    "avg_price": 108,
+    "min_price": 108,
+    "max_price": 108,
+    "avg_purchase_interval_days": 23.0
+  },
+  {
+    "product_id": "ミツカン 米酢500ml",
+    "display_name": "米酢500ml",
+    "brand": "ミツカン",
+    "category": "調味料",
+    "typical_weight": "500ml",
+    "raw_names": [
+      "ミツカン米酢500ml[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-05-04",
+    "last_purchased": "2026-03-09",
+    "avg_price": 228,
+    "min_price": 228,
+    "max_price": 228,
+    "avg_purchase_interval_days": 154.5
+  },
+  {
+    "product_id": "ヤマキ 徳一番かつおパック2g×20袋",
+    "display_name": "徳一番かつおパック2g×20袋",
+    "brand": "ヤマキ",
+    "category": "魚介類",
+    "typical_weight": "2g×20",
+    "raw_names": [
+      "ヤマキ徳一番かつおパック2g×20袋[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-09-26",
+    "avg_price": 318,
+    "min_price": 298,
+    "max_price": 328,
+    "avg_purchase_interval_days": 112.0
+  },
+  {
+    "product_id": "冷凍えび・いかミックス200g1パック",
+    "display_name": "冷凍えび・いかミックス200g1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "200g",
+    "raw_names": [
+      "冷凍えび・いかミックス200g1パック[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 4,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2026-02-20",
+    "avg_price": 531,
+    "min_price": 398,
+    "max_price": 796,
+    "avg_purchase_interval_days": 56.5
+  },
+  {
+    "product_id": "北海道産ようてい男しゃく1袋",
+    "display_name": "北海道産ようてい男しゃく1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "北海道産ようてい男しゃく1袋[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-01-31",
+    "avg_price": 285,
+    "min_price": 258,
+    "max_price": 298,
+    "avg_purchase_interval_days": 11.0
+  },
+  {
+    "product_id": "国内産若どりささみ(加熱用)250g",
+    "display_name": "国内産若どりささみ(加熱用)250g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "250g",
+    "raw_names": [
+      "国内産若どりささみ(加熱用)250g(100g当たり148円)[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-01-31",
+    "last_purchased": "2025-02-21",
+    "avg_price": 370,
+    "min_price": 370,
+    "max_price": 370,
+    "avg_purchase_interval_days": 10.5
+  },
+  {
+    "product_id": "国内産若どりむね肉２枚５９０ｇ",
+    "display_name": "国内産若どりむね肉２枚５９０ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "国内産若どりむね肉２枚５９０ｇ[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-11-21",
+    "last_purchased": "2026-02-10",
+    "avg_price": 553,
+    "min_price": 406,
+    "max_price": 664,
+    "avg_purchase_interval_days": 40.5
+  },
+  {
+    "product_id": "国内産若どりもも肉1枚250g",
+    "display_name": "国内産若どりもも肉1枚250g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "250g",
+    "raw_names": [
+      "国内産若どりもも肉1枚250g(100g当たり148円)[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 4,
+    "first_purchased": "2025-05-18",
+    "last_purchased": "2025-07-04",
+    "avg_price": 493,
+    "min_price": 370,
+    "max_price": 740,
+    "avg_purchase_interval_days": 23.5
+  },
+  {
+    "product_id": "国内産若どりもも肉２枚５６０ｇ",
+    "display_name": "国内産若どりもも肉２枚５６０ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "国内産若どりもも肉２枚５６０ｇ[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-12-01",
+    "last_purchased": "2026-03-20",
+    "avg_price": 833,
+    "min_price": 652,
+    "max_price": 932,
+    "avg_purchase_interval_days": 54.5
+  },
+  {
+    "product_id": "国内産豚挽肉(解凍)340g",
+    "display_name": "国内産豚挽肉(解凍)340g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "340g",
+    "raw_names": [
+      "国内産豚挽肉(解凍)340g(100g当たり128円)[外税8%]",
+      "国内産豚挽肉(解凍)340g(100g当たり138円)[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 4,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-04-17",
+    "avg_price": 603,
+    "min_price": 469,
+    "max_price": 870,
+    "avg_purchase_interval_days": 34.5
+  },
+  {
+    "product_id": "国内産豚肉ロース「極」うす切り100g",
+    "display_name": "国内産豚肉ロース「極」うす切り100g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "100g",
+    "raw_names": [
+      "国内産豚肉ロース「極」うす切り100g(100g当たり248円)[外税8%]",
+      "国内産豚肉ロース「極」うす切り100g(100g当たり258円)[外税8%]",
+      "国内産豚肉ロース「極」うす切り100g(100g当たり278円)[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-07-04",
+    "avg_price": 261,
+    "min_price": 248,
+    "max_price": 278,
+    "avg_purchase_interval_days": 88.0
+  },
+  {
+    "product_id": "宮崎産他ピーマン1袋",
+    "display_name": "宮崎産他ピーマン1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "宮崎産他ピーマン1袋[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-05-04",
+    "avg_price": 119,
+    "min_price": 99,
+    "max_price": 158,
+    "avg_purchase_interval_days": 43.0
+  },
+  {
+    "product_id": "愛知産他春キャベツ1/2切",
+    "display_name": "愛知産他春キャベツ1/2切",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "愛知産他春キャベツ1/2切[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-02-14",
+    "avg_price": 258,
+    "min_price": 258,
+    "max_price": 258,
+    "avg_purchase_interval_days": 11.0
+  },
+  {
+    "product_id": "日の出料理酒1000ml",
+    "display_name": "日の出料理酒1000ml",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": "1000ml",
+    "raw_names": [
+      "日の出料理酒1000ml[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2025-01-31",
+    "last_purchased": "2026-02-20",
+    "avg_price": 211,
+    "min_price": 198,
+    "max_price": 218,
+    "avg_purchase_interval_days": 192.5
+  },
+  {
+    "product_id": "春キャベツ1玉",
+    "display_name": "春キャベツ1玉",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[兵庫県産]春キャベツ1玉[外税8%]",
+      "[愛知県産]春キャベツ1玉[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 3,
+    "first_purchased": "2026-03-09",
+    "last_purchased": "2026-03-20",
+    "avg_price": 178,
+    "min_price": 138,
+    "max_price": 198,
+    "avg_purchase_interval_days": 5.5
+  },
+  {
+    "product_id": "生たら切身(加熱用)3切入1パック",
+    "display_name": "生たら切身(加熱用)3切入1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "3切入",
+    "raw_names": [
+      "生たら切身(加熱用)3切入1パック[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 4,
+    "first_purchased": "2026-02-07",
+    "last_purchased": "2026-03-14",
+    "avg_price": 863,
+    "min_price": 625,
+    "max_price": 1340,
+    "avg_purchase_interval_days": 17.5
+  },
+  {
+    "product_id": "骨取り塩さば3枚1パック",
+    "display_name": "骨取り塩さば3枚1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "骨取り塩さば3枚1パック[外税8%]"
+    ],
+    "purchase_count": 3,
+    "total_quantity": 5,
+    "first_purchased": "2026-01-31",
+    "last_purchased": "2026-02-10",
+    "avg_price": 939,
+    "min_price": 498,
+    "max_price": 1160,
+    "avg_purchase_interval_days": 5.0
+  },
+  {
+    "product_id": "さつまいも(なると金時)1本",
+    "display_name": "さつまいも(なると金時)1本",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[徳島県産]さつまいも(なると金時)1本[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2025-11-13",
+    "avg_price": 99,
+    "min_price": 99,
+    "max_price": 99,
+    "avg_purchase_interval_days": 14.0
+  },
+  {
+    "product_id": "よつ葉乳業 よつ葉バター加塩150g",
+    "display_name": "よつ葉バター加塩150g",
+    "brand": "よつ葉乳業",
+    "category": "乳製品",
+    "typical_weight": "150g",
+    "raw_names": [
+      "よつ葉乳業よつ葉バター加塩150g[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2026-01-08",
+    "avg_price": 428,
+    "min_price": 398,
+    "max_price": 458,
+    "avg_purchase_interval_days": 230.0
+  },
+  {
+    "product_id": "アメリカ産豚肉バラ切りおとし195g",
+    "display_name": "アメリカ産豚肉バラ切りおとし195g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "195g",
+    "raw_names": [
+      "アメリカ産豚肉バラ切りおとし195g(100g当たり148円)[外税8%]",
+      "アメリカ産豚肉バラ切りおとし195g(100g当たり208円)[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-03-10",
+    "avg_price": 346,
+    "min_price": 288,
+    "max_price": 405,
+    "avg_purchase_interval_days": 46.0
+  },
+  {
+    "product_id": "アメリカ産豚肉ロース「極」うす切り２８０ｇ",
+    "display_name": "アメリカ産豚肉ロース「極」うす切り２８０ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "アメリカ産豚肉ロース「極」うす切り２８０ｇ[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-11-13",
+    "last_purchased": "2025-12-01",
+    "avg_price": 514,
+    "min_price": 439,
+    "max_price": 590,
+    "avg_purchase_interval_days": 18.0
+  },
+  {
+    "product_id": "オタフクお好みソース500g",
+    "display_name": "オタフクお好みソース500g",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": "500g",
+    "raw_names": [
+      "オタフクお好みソース500g[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-04-17",
+    "last_purchased": "2026-03-09",
+    "avg_price": 323,
+    "min_price": 298,
+    "max_price": 348,
+    "avg_purchase_interval_days": 326.0
+  },
+  {
+    "product_id": "カルビー じゃがりこサラダ57g",
+    "display_name": "じゃがりこサラダ57g",
+    "brand": "カルビー",
+    "category": "野菜",
+    "typical_weight": "57g",
+    "raw_names": [
+      "カルビーじゃがりこサラダ57g[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 3,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2026-03-20",
+    "avg_price": 202,
+    "min_price": 128,
+    "max_price": 276,
+    "avg_purchase_interval_days": 421.0
+  },
+  {
+    "product_id": "カンエツ生っ粋のこんにゃく220g",
+    "display_name": "カンエツ生っ粋のこんにゃく220g",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": "220g",
+    "raw_names": [
+      "カンエツ生っ粋のこんにゃく220g[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 3,
+    "first_purchased": "2025-02-26",
+    "last_purchased": "2025-05-04",
+    "avg_price": 134,
+    "min_price": 89,
+    "max_price": 178,
+    "avg_purchase_interval_days": 67.0
+  },
+  {
+    "product_id": "キッコーマンソイフーズ 豆乳飲料フルーツミックス1000ml",
+    "display_name": "豆乳飲料フルーツミックス1000ml",
+    "brand": "キッコーマンソイフーズ",
+    "category": "飲料",
+    "typical_weight": "1000ml",
+    "raw_names": [
+      "キッコーマンソイフーズ豆乳飲料フルーツミックス1000ml[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 3,
+    "first_purchased": "2025-12-01",
+    "last_purchased": "2026-01-08",
+    "avg_price": 308,
+    "min_price": 199,
+    "max_price": 418,
+    "avg_purchase_interval_days": 38.0
+  },
+  {
+    "product_id": "クレハ クレラップミニ22cm×50m",
+    "display_name": "クレラップミニ22cm×50m",
+    "brand": "クレハ",
+    "category": "日用品",
+    "typical_weight": "22cm×50m",
+    "raw_names": [
+      "クレハクレラップミニ22cm×50m[外税10%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 3,
+    "first_purchased": "2025-03-10",
+    "last_purchased": "2026-01-08",
+    "avg_price": 522,
+    "min_price": 288,
+    "max_price": 756,
+    "avg_purchase_interval_days": 304.0
+  },
+  {
+    "product_id": "スターセレクト 六条麦茶56袋入",
+    "display_name": "六条麦茶56袋入",
+    "brand": "スターセレクト",
+    "category": "飲料",
+    "typical_weight": "56袋入",
+    "raw_names": [
+      "スターセレクト六条麦茶56袋入[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-03",
+    "last_purchased": "2026-03-20",
+    "avg_price": 174,
+    "min_price": 169,
+    "max_price": 178,
+    "avg_purchase_interval_days": 410.0
+  },
+  {
+    "product_id": "スマイルライフ 100%果汁ピンクグレープフルーツ1000ml",
+    "display_name": "100%果汁ピンクグレープフルーツ1000ml",
+    "brand": "スマイルライフ",
+    "category": "飲料",
+    "typical_weight": "1000ml",
+    "raw_names": [
+      "スマイルライフ100%果汁ピンクグレープフルーツ1000ml[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-26",
+    "last_purchased": "2025-03-04",
+    "avg_price": 199,
+    "min_price": 199,
+    "max_price": 199,
+    "avg_purchase_interval_days": 6.0
+  },
+  {
+    "product_id": "スマイルライフ シューアイスバニラ8コ入",
+    "display_name": "シューアイスバニラ8コ入",
+    "brand": "スマイルライフ",
+    "category": "お菓子",
+    "typical_weight": "8コ入",
+    "raw_names": [
+      "スマイルライフシューアイスバニラ8コ入[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-03-10",
+    "avg_price": 218,
+    "min_price": 199,
+    "max_price": 238,
+    "avg_purchase_interval_days": 31.0
+  },
+  {
+    "product_id": "スマイルライフ ポタージュ8袋",
+    "display_name": "ポタージュ8袋",
+    "brand": "スマイルライフ",
+    "category": "インスタント・レトルト",
+    "typical_weight": null,
+    "raw_names": [
+      "スマイルライフポタージュ8袋[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-03-04",
+    "avg_price": 188,
+    "min_price": 178,
+    "max_price": 198,
+    "avg_purchase_interval_days": 25.0
+  },
+  {
+    "product_id": "スマイルライフ 片栗粉450g",
+    "display_name": "片栗粉450g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "450g",
+    "raw_names": [
+      "スマイルライフ片栗粉450g[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-03",
+    "last_purchased": "2026-03-09",
+    "avg_price": 218,
+    "min_price": 218,
+    "max_price": 218,
+    "avg_purchase_interval_days": 399.0
+  },
+  {
+    "product_id": "スマイルライフ 生で旨いちくわ4本入",
+    "display_name": "生で旨いちくわ4本入",
+    "brand": "スマイルライフ",
+    "category": "加工食品",
+    "typical_weight": "4本入",
+    "raw_names": [
+      "スマイルライフ生で旨いちくわ4本入[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2026-01-31",
+    "avg_price": 98,
+    "min_price": 98,
+    "max_price": 99,
+    "avg_purchase_interval_days": 387.0
+  },
+  {
+    "product_id": "スマイルライフ 角砂糖450g",
+    "display_name": "角砂糖450g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "450g",
+    "raw_names": [
+      "スマイルライフ角砂糖450g[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-09-26",
+    "last_purchased": "2026-03-20",
+    "avg_price": 278,
+    "min_price": 278,
+    "max_price": 278,
+    "avg_purchase_interval_days": 175.0
+  },
+  {
+    "product_id": "チリ産骨取り銀鮭(解凍・養殖・加熱用)2切1パック",
+    "display_name": "チリ産骨取り銀鮭(解凍・養殖・加熱用)2切1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "チリ産骨取り銀鮭(解凍・養殖・加熱用)2切1パック[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2026-02-20",
+    "last_purchased": "2026-03-20",
+    "avg_price": 438,
+    "min_price": 417,
+    "max_price": 459,
+    "avg_purchase_interval_days": 28.0
+  },
+  {
+    "product_id": "ニチレイ たいやき5コ入",
+    "display_name": "たいやき5コ入",
+    "brand": "ニチレイ",
+    "category": "お菓子",
+    "typical_weight": "5コ入",
+    "raw_names": [
+      "ニチレイたいやき5コ入[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2026-01-08",
+    "avg_price": 388,
+    "min_price": 378,
+    "max_price": 398,
+    "avg_purchase_interval_days": 350.0
+  },
+  {
+    "product_id": "パスコ 超熟山型6枚",
+    "display_name": "超熟山型6枚",
+    "brand": "パスコ",
+    "category": "パン",
+    "typical_weight": null,
+    "raw_names": [
+      "パスコ超熟山型6枚[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-26",
+    "last_purchased": "2025-03-10",
+    "avg_price": 189,
+    "min_price": 189,
+    "max_price": 189,
+    "avg_purchase_interval_days": 12.0
+  },
+  {
+    "product_id": "マルハニチロいわしみそ煮100g",
+    "display_name": "マルハニチロいわしみそ煮100g",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "100g",
+    "raw_names": [
+      "マルハニチロいわしみそ煮100g[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 4,
+    "first_purchased": "2025-06-02",
+    "last_purchased": "2025-07-04",
+    "avg_price": 267,
+    "min_price": 198,
+    "max_price": 336,
+    "avg_purchase_interval_days": 32.0
+  },
+  {
+    "product_id": "レタス1玉",
+    "display_name": "レタス1玉",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[長野県産]レタス1玉[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2025-07-04",
+    "avg_price": 148,
+    "min_price": 138,
+    "max_price": 158,
+    "avg_purchase_interval_days": 42.0
+  },
+  {
+    "product_id": "丸幸黒烏龍茶ティーバッグ54袋入",
+    "display_name": "丸幸黒烏龍茶ティーバッグ54袋入",
+    "brand": null,
+    "category": "飲料",
+    "typical_weight": "54袋入",
+    "raw_names": [
+      "丸幸黒烏龍茶ティーバッグ54袋入[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2025-07-04",
+    "avg_price": 398,
+    "min_price": 398,
+    "max_price": 398,
+    "avg_purchase_interval_days": 42.0
+  },
+  {
+    "product_id": "北海道産さらさらゴールド1袋",
+    "display_name": "北海道産さらさらゴールド1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "北海道産さらさらゴールド1袋[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2025-11-21",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": 22.0
+  },
+  {
+    "product_id": "北海道産よくねた玉ねぎ1袋",
+    "display_name": "北海道産よくねた玉ねぎ1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "北海道産よくねた玉ねぎ1袋[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-05-18",
+    "last_purchased": "2025-07-04",
+    "avg_price": 258,
+    "min_price": 258,
+    "max_price": 258,
+    "avg_purchase_interval_days": 47.0
+  },
+  {
+    "product_id": "北海道産ホクホク南瓜（りょうおもい）400ｇ入1パック",
+    "display_name": "北海道産ホクホク南瓜（りょうおもい）400ｇ入1パック",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "北海道産ホクホク南瓜（りょうおもい）400ｇ入1パック[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-11-21",
+    "last_purchased": "2025-12-01",
+    "avg_price": 236,
+    "min_price": 236,
+    "max_price": 236,
+    "avg_purchase_interval_days": 10.0
+  },
+  {
+    "product_id": "北海道産他サラダ玉ねぎ1ネット",
+    "display_name": "北海道産他サラダ玉ねぎ1ネット",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "北海道産他サラダ玉ねぎ1ネット[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-09-26",
+    "last_purchased": "2025-10-16",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": 20.0
+  },
+  {
+    "product_id": "北海道産他玉ねぎ【5コ】1袋",
+    "display_name": "北海道産他玉ねぎ【5コ】1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "北海道産他玉ねぎ【5コ】1袋[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-03",
+    "last_purchased": "2025-03-10",
+    "avg_price": 358,
+    "min_price": 358,
+    "max_price": 358,
+    "avg_purchase_interval_days": 35.0
+  },
+  {
+    "product_id": "国内産若どりもも肉2枚520g",
+    "display_name": "国内産若どりもも肉2枚520g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "520g",
+    "raw_names": [
+      "国内産若どりもも肉2枚520g(100g当たり138円)[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-03-04",
+    "avg_price": 717,
+    "min_price": 717,
+    "max_price": 717,
+    "avg_purchase_interval_days": 18.0
+  },
+  {
+    "product_id": "国内産若どり筋なしささみ(加熱用)220g",
+    "display_name": "国内産若どり筋なしささみ(加熱用)220g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "220g",
+    "raw_names": [
+      "国内産若どり筋なしささみ(加熱用)220g(100g当たり168円)[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-05-04",
+    "last_purchased": "2025-05-18",
+    "avg_price": 369,
+    "min_price": 369,
+    "max_price": 369,
+    "avg_purchase_interval_days": 14.0
+  },
+  {
+    "product_id": "国内産豚肉ロースカツ・ステーキ用2枚180g",
+    "display_name": "国内産豚肉ロースカツ・ステーキ用2枚180g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "180g",
+    "raw_names": [
+      "国内産豚肉ロースカツ・ステーキ用2枚180g(100g当たり278円)[外税8%]",
+      "国内産豚肉ロースカツ・ステーキ用2枚180g(100g当たり298円)[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-03-04",
+    "last_purchased": "2025-05-23",
+    "avg_price": 518,
+    "min_price": 500,
+    "max_price": 536,
+    "avg_purchase_interval_days": 80.0
+  },
+  {
+    "product_id": "徳島産他れんこん150ｇ入1パック",
+    "display_name": "徳島産他れんこん150ｇ入1パック",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "徳島産他れんこん150ｇ入1パック[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-21",
+    "last_purchased": "2025-03-28",
+    "avg_price": 214,
+    "min_price": 192,
+    "max_price": 237,
+    "avg_purchase_interval_days": 35.0
+  },
+  {
+    "product_id": "新潟県産無洗米こしひかり５ｋｇ",
+    "display_name": "新潟県産無洗米こしひかり５ｋｇ",
+    "brand": null,
+    "category": "米・穀類",
+    "typical_weight": null,
+    "raw_names": [
+      "新潟県産無洗米こしひかり５ｋｇ[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-09-26",
+    "last_purchased": "2025-10-16",
+    "avg_price": 4830,
+    "min_price": 4580,
+    "max_price": 5080,
+    "avg_purchase_interval_days": 20.0
+  },
+  {
+    "product_id": "洋にんじん【1本】",
+    "display_name": "洋にんじん【1本】",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[北海道産]洋にんじん【1本】[外税8%]",
+      "[鹿児島県産]洋にんじん【1本】[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 4,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-10-30",
+    "avg_price": 118,
+    "min_price": 118,
+    "max_price": 118,
+    "avg_purchase_interval_days": 280.0
+  },
+  {
+    "product_id": "白ねぎ1本",
+    "display_name": "白ねぎ1本",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[埼玉県産]白ねぎ1本[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 3,
+    "first_purchased": "2025-02-26",
+    "last_purchased": "2026-02-20",
+    "avg_price": 150,
+    "min_price": 99,
+    "max_price": 200,
+    "avg_purchase_interval_days": 359.0
+  },
+  {
+    "product_id": "福岡産いちご(あまおう)1パック",
+    "display_name": "福岡産いちご(あまおう)1パック",
+    "brand": null,
+    "category": "果物",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "福岡産いちご(あまおう)1パック[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-03-04",
+    "last_purchased": "2026-03-14",
+    "avg_price": 548,
+    "min_price": 498,
+    "max_price": 598,
+    "avg_purchase_interval_days": 375.0
+  },
+  {
+    "product_id": "福岡産他みず菜1袋",
+    "display_name": "福岡産他みず菜1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "福岡産他みず菜1袋[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-01-31",
+    "last_purchased": "2025-02-21",
+    "avg_price": 158,
+    "min_price": 158,
+    "max_price": 158,
+    "avg_purchase_interval_days": 21.0
+  },
+  {
+    "product_id": "秋田県産無洗米あきたこまち5kg",
+    "display_name": "秋田県産無洗米あきたこまち5kg",
+    "brand": null,
+    "category": "米・穀類",
+    "typical_weight": "5kg",
+    "raw_names": [
+      "秋田県産無洗米あきたこまち5kg[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-03",
+    "last_purchased": "2026-03-20",
+    "avg_price": 4180,
+    "min_price": 3880,
+    "max_price": 4480,
+    "avg_purchase_interval_days": 410.0
+  },
+  {
+    "product_id": "釜揚げしらす50g1パック",
+    "display_name": "釜揚げしらす50g1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "50g",
+    "raw_names": [
+      "釜揚げしらす50g1パック[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2026-02-07",
+    "last_purchased": "2026-02-24",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": 17.0
+  },
+  {
+    "product_id": "雪印メグミルク雪印コーヒー1000ml",
+    "display_name": "雪印メグミルク雪印コーヒー1000ml",
+    "brand": null,
+    "category": "飲料",
+    "typical_weight": "1000ml",
+    "raw_names": [
+      "雪印メグミルク雪印コーヒー1000ml[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-05-18",
+    "last_purchased": "2025-05-23",
+    "avg_price": 139,
+    "min_price": 139,
+    "max_price": 139,
+    "avg_purchase_interval_days": 5.0
+  },
+  {
+    "product_id": "骨取り塩さば2枚1パック",
+    "display_name": "骨取り塩さば2枚1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "骨取り塩さば2枚1パック[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2026-02-07",
+    "avg_price": 358,
+    "min_price": 358,
+    "max_price": 358,
+    "avg_purchase_interval_days": 100.0
+  },
+  {
+    "product_id": "高知産他なす5本入1袋",
+    "display_name": "高知産他なす5本入1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": "5本入",
+    "raw_names": [
+      "高知産他なす5本入1袋[外税8%]"
+    ],
+    "purchase_count": 2,
+    "total_quantity": 2,
+    "first_purchased": "2025-05-04",
+    "last_purchased": "2025-05-18",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": 14.0
+  },
+  {
+    "product_id": "1/2日分の野菜が摂れる10品目の洋風サラダ175g1パック",
+    "display_name": "1/2日分の野菜が摂れる10品目の洋風サラダ175g1パック",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": "175g",
+    "raw_names": [
+      "1/2日分の野菜が摂れる10品目の洋風サラダ175g1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-01-09",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "「牛6:豚4」国内産合挽肉(解凍)200g",
+    "display_name": "「牛6:豚4」国内産合挽肉(解凍)200g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "200g",
+    "raw_names": [
+      "「牛6:豚4」国内産合挽肉(解凍)200g(100g当たり208円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-09-26",
+    "last_purchased": "2025-09-26",
+    "avg_price": 416,
+    "min_price": 416,
+    "max_price": 416,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "「牛6:豚4」国内産合挽肉(解凍)210g",
+    "display_name": "「牛6:豚4」国内産合挽肉(解凍)210g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "210g",
+    "raw_names": [
+      "「牛6:豚4」国内産合挽肉(解凍)210g(100g当たり218円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 457,
+    "min_price": 457,
+    "max_price": 457,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "「豚7:牛3」国内産合挽肉(解凍)140g",
+    "display_name": "「豚7:牛3」国内産合挽肉(解凍)140g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "140g",
+    "raw_names": [
+      "「豚7:牛3」国内産合挽肉(解凍)140g(100g当たり178円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-04",
+    "last_purchased": "2025-05-04",
+    "avg_price": 249,
+    "min_price": 249,
+    "max_price": 249,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "「豚7:牛3」国内産合挽肉(解凍)290g",
+    "display_name": "「豚7:牛3」国内産合挽肉(解凍)290g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "290g",
+    "raw_names": [
+      "「豚7:牛3」国内産合挽肉(解凍)290g(100g当たり168円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 2,
+    "first_purchased": "2025-03-20",
+    "last_purchased": "2025-03-20",
+    "avg_price": 974,
+    "min_price": 974,
+    "max_price": 974,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "「豚7:牛3」国内産合挽肉(解凍)440g",
+    "display_name": "「豚7:牛3」国内産合挽肉(解凍)440g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "440g",
+    "raw_names": [
+      "「豚7:牛3」国内産合挽肉(解凍)440g(100g当たり165円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-31",
+    "last_purchased": "2025-01-31",
+    "avg_price": 726,
+    "min_price": 726,
+    "max_price": 726,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "いかるが 酪農牛乳大地の響1000ml",
+    "display_name": "酪農牛乳大地の響1000ml",
+    "brand": "いかるが",
+    "category": "乳製品",
+    "typical_weight": "1000ml",
+    "raw_names": [
+      "いかるが酪農牛乳大地の響1000ml[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 238,
+    "min_price": 238,
+    "max_price": 238,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "くらしモア・はごろもシーチキンLフレーク70g×4缶",
+    "display_name": "くらしモア・はごろもシーチキンLフレーク70g×4缶",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "70g×4",
+    "raw_names": [
+      "くらしモア・はごろもシーチキンLフレーク70g×4缶[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-04",
+    "last_purchased": "2025-03-04",
+    "avg_price": 498,
+    "min_price": 498,
+    "max_price": 498,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "さつまいも1本",
+    "display_name": "さつまいも1本",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[徳島県産]さつまいも1本[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-03-09",
+    "last_purchased": "2026-03-09",
+    "avg_price": 98,
+    "min_price": 98,
+    "max_price": 98,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "はくさい1/4切",
+    "display_name": "はくさい1/4切",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[長野県産]はくさい1/4切[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-07-16",
+    "last_purchased": "2025-07-16",
+    "avg_price": 138,
+    "min_price": 138,
+    "max_price": 138,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "よつ葉 よつ葉バター加塩150g",
+    "display_name": "よつ葉バター加塩150g",
+    "brand": "よつ葉",
+    "category": "乳製品",
+    "typical_weight": "150g",
+    "raw_names": [
+      "よつ葉よつ葉バター加塩150g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-03",
+    "last_purchased": "2025-02-03",
+    "avg_price": 398,
+    "min_price": 398,
+    "max_price": 398,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "アスパラ1束",
+    "display_name": "アスパラ1束",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[メキシコ産]アスパラ1束[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-10",
+    "last_purchased": "2025-03-10",
+    "avg_price": 158,
+    "min_price": 158,
+    "max_price": 158,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "アメリカ産レモン2コ1袋",
+    "display_name": "アメリカ産レモン2コ1袋",
+    "brand": null,
+    "category": "果物",
+    "typical_weight": null,
+    "raw_names": [
+      "アメリカ産レモン2コ1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-04",
+    "last_purchased": "2025-05-04",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "アメリカ産豚肉バラ「極」うす切り170g",
+    "display_name": "アメリカ産豚肉バラ「極」うす切り170g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "170g",
+    "raw_names": [
+      "アメリカ産豚肉バラ「極」うす切り170g(100g当たり248円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-04",
+    "last_purchased": "2025-05-04",
+    "avg_price": 421,
+    "min_price": 421,
+    "max_price": 421,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "アメリカ産豚肉バラ切りおとし250g",
+    "display_name": "アメリカ産豚肉バラ切りおとし250g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "250g",
+    "raw_names": [
+      "アメリカ産豚肉バラ切りおとし250g(100g当たり158円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 395,
+    "min_price": 395,
+    "max_price": 395,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "アメリカ産豚肉バラ焼肉(サムギョプサル用)160g",
+    "display_name": "アメリカ産豚肉バラ焼肉(サムギョプサル用)160g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "160g",
+    "raw_names": [
+      "アメリカ産豚肉バラ焼肉(サムギョプサル用)160g(100g当たり248円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-06-02",
+    "last_purchased": "2025-06-02",
+    "avg_price": 396,
+    "min_price": 396,
+    "max_price": 396,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "アメリカ産豚肉ロースカツ・ステーキ用２７０ｇ",
+    "display_name": "アメリカ産豚肉ロースカツ・ステーキ用２７０ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "アメリカ産豚肉ロースカツ・ステーキ用２７０ｇ[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2025-10-30",
+    "avg_price": 453,
+    "min_price": 453,
+    "max_price": 453,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "アメリカ産豚肉ロース生姜焼260g",
+    "display_name": "アメリカ産豚肉ロース生姜焼260g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "260g",
+    "raw_names": [
+      "アメリカ産豚肉ロース生姜焼260g(100g当たり138円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-10",
+    "last_purchased": "2025-03-10",
+    "avg_price": 358,
+    "min_price": 358,
+    "max_price": 358,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "アメリカ産豚肉厚切りロースカツ・ステーキ用280g",
+    "display_name": "アメリカ産豚肉厚切りロースカツ・ステーキ用280g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "280g",
+    "raw_names": [
+      "アメリカ産豚肉厚切りロースカツ・ステーキ用280g(100g当たり128円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 358,
+    "min_price": 358,
+    "max_price": 358,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "カクダイピロークッピーラムネ78g",
+    "display_name": "カクダイピロークッピーラムネ78g",
+    "brand": null,
+    "category": "お菓子",
+    "typical_weight": "78g",
+    "raw_names": [
+      "カクダイピロークッピーラムネ78g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 316,
+    "min_price": 316,
+    "max_price": 316,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "カゴメ ウスターソース500ml",
+    "display_name": "ウスターソース500ml",
+    "brand": "カゴメ",
+    "category": "調味料",
+    "typical_weight": "500ml",
+    "raw_names": [
+      "カゴメウスターソース500ml[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 238,
+    "min_price": 238,
+    "max_price": 238,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "カゴメ 基本のトマトソース295g",
+    "display_name": "基本のトマトソース295g",
+    "brand": "カゴメ",
+    "category": "野菜",
+    "typical_weight": "295g",
+    "raw_names": [
+      "カゴメ基本のトマトソース295g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-20",
+    "last_purchased": "2025-03-20",
+    "avg_price": 248,
+    "min_price": 248,
+    "max_price": 248,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "カンエツ生っ粋の糸こんにゃく黒180g",
+    "display_name": "カンエツ生っ粋の糸こんにゃく黒180g",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": "180g",
+    "raw_names": [
+      "カンエツ生っ粋の糸こんにゃく黒180g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 2,
+    "first_purchased": "2025-06-02",
+    "last_purchased": "2025-06-02",
+    "avg_price": 178,
+    "min_price": 178,
+    "max_price": 178,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "キッコーマンしょうゆこいくち1L",
+    "display_name": "キッコーマンしょうゆこいくち1L",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": "1L",
+    "raw_names": [
+      "キッコーマンしょうゆこいくち1L[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-03-09",
+    "last_purchased": "2026-03-09",
+    "avg_price": 258,
+    "min_price": 258,
+    "max_price": 258,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "キッコーマンソイフーズ 豆乳飲料麦芽コーヒー1000ml",
+    "display_name": "豆乳飲料麦芽コーヒー1000ml",
+    "brand": "キッコーマンソイフーズ",
+    "category": "飲料",
+    "typical_weight": "1000ml",
+    "raw_names": [
+      "キッコーマンソイフーズ豆乳飲料麦芽コーヒー1000ml[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-12-01",
+    "last_purchased": "2025-12-01",
+    "avg_price": 209,
+    "min_price": 209,
+    "max_price": 209,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "キョクヨーいわし蒲焼90g",
+    "display_name": "キョクヨーいわし蒲焼90g",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "90g",
+    "raw_names": [
+      "キョクヨーいわし蒲焼90g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-12-01",
+    "last_purchased": "2025-12-01",
+    "avg_price": 178,
+    "min_price": 178,
+    "max_price": 178,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ギンビスたべっ子どうぶつバター63g",
+    "display_name": "ギンビスたべっ子どうぶつバター63g",
+    "brand": null,
+    "category": "乳製品",
+    "typical_weight": "63g",
+    "raw_names": [
+      "ギンビスたべっ子どうぶつバター63g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-09-26",
+    "last_purchased": "2025-09-26",
+    "avg_price": 99,
+    "min_price": 99,
+    "max_price": 99,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "クノール カップスープコーンクリーム8袋入",
+    "display_name": "カップスープコーンクリーム8袋入",
+    "brand": "クノール",
+    "category": "インスタント・レトルト",
+    "typical_weight": "8袋入",
+    "raw_names": [
+      "クノールカップスープコーンクリーム8袋入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 368,
+    "min_price": 368,
+    "max_price": 368,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "クレハ クレラップ30cm×50m",
+    "display_name": "クレラップ30cm×50m",
+    "brand": "クレハ",
+    "category": "日用品",
+    "typical_weight": "30cm×50m",
+    "raw_names": [
+      "クレハクレラップ30cm×50m[外税10%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-01-08",
+    "last_purchased": "2026-01-08",
+    "avg_price": 478,
+    "min_price": 478,
+    "max_price": 478,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "グリコ つぶつぶいちごポッキー2袋入",
+    "display_name": "つぶつぶいちごポッキー2袋入",
+    "brand": "グリコ",
+    "category": "果物",
+    "typical_weight": "2袋入",
+    "raw_names": [
+      "グリコつぶつぶいちごポッキー2袋入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 138,
+    "min_price": 138,
+    "max_price": 138,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "グリコ クレアおばさんのクリームシチュー142g",
+    "display_name": "クレアおばさんのクリームシチュー142g",
+    "brand": "グリコ",
+    "category": "インスタント・レトルト",
+    "typical_weight": "142g",
+    "raw_names": [
+      "グリコクレアおばさんのクリームシチュー142g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-01-31",
+    "last_purchased": "2026-01-31",
+    "avg_price": 238,
+    "min_price": 238,
+    "max_price": 238,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "サンふじりんごSサイズ1玉",
+    "display_name": "サンふじりんごSサイズ1玉",
+    "brand": null,
+    "category": "果物",
+    "typical_weight": null,
+    "raw_names": [
+      "[青森県産]サンふじりんごSサイズ1玉[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-20",
+    "last_purchased": "2026-02-20",
+    "avg_price": 178,
+    "min_price": 178,
+    "max_price": 178,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ジョナゴールドりんご2玉入1パック",
+    "display_name": "ジョナゴールドりんご2玉入1パック",
+    "brand": null,
+    "category": "果物",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "[青森県産]ジョナゴールドりんご2玉入1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-07-04",
+    "last_purchased": "2025-07-04",
+    "avg_price": 598,
+    "min_price": 598,
+    "max_price": 598,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スターセレクト さといも300g",
+    "display_name": "さといも300g",
+    "brand": "スターセレクト",
+    "category": "野菜",
+    "typical_weight": "300g",
+    "raw_names": [
+      "スターセレクトさといも300g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-20",
+    "last_purchased": "2026-02-20",
+    "avg_price": 498,
+    "min_price": 498,
+    "max_price": 498,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スターセレクト しょうゆせんべい18枚入",
+    "display_name": "しょうゆせんべい18枚入",
+    "brand": "スターセレクト",
+    "category": "調味料",
+    "typical_weight": "18枚入",
+    "raw_names": [
+      "スターセレクトしょうゆせんべい18枚入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 108,
+    "min_price": 108,
+    "max_price": 108,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スターセレクト コーンフレークシュガー230g",
+    "display_name": "コーンフレークシュガー230g",
+    "brand": "スターセレクト",
+    "category": "米・穀類",
+    "typical_weight": "230g",
+    "raw_names": [
+      "スターセレクトコーンフレークシュガー230g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-01-09",
+    "avg_price": 228,
+    "min_price": 228,
+    "max_price": 228,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スターセレクト ブロッコリー250g",
+    "display_name": "ブロッコリー250g",
+    "brand": "スターセレクト",
+    "category": "野菜",
+    "typical_weight": "250g",
+    "raw_names": [
+      "スターセレクトブロッコリー250g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 328,
+    "min_price": 328,
+    "max_price": 328,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スターセレクト 北海道産栗かぼちゃ300g",
+    "display_name": "北海道産栗かぼちゃ300g",
+    "brand": "スターセレクト",
+    "category": "野菜",
+    "typical_weight": "300g",
+    "raw_names": [
+      "スターセレクト北海道産栗かぼちゃ300g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-07",
+    "last_purchased": "2026-02-07",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スターセレクト 柿の種&ピーナッツ200g",
+    "display_name": "柿の種&ピーナッツ200g",
+    "brand": "スターセレクト",
+    "category": "お菓子",
+    "typical_weight": "200g",
+    "raw_names": [
+      "スターセレクト柿の種&ピーナッツ200g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-01-09",
+    "avg_price": 178,
+    "min_price": 178,
+    "max_price": 178,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スペイン産豚肉バラうす切り（解凍品）２６０ｇ",
+    "display_name": "スペイン産豚肉バラうす切り（解凍品）２６０ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "スペイン産豚肉バラうす切り（解凍品）２６０ｇ[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-11-13",
+    "last_purchased": "2025-11-13",
+    "avg_price": 509,
+    "min_price": 509,
+    "max_price": 509,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ あく抜き不要糸こんにゃく黒200g",
+    "display_name": "あく抜き不要糸こんにゃく黒200g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "200g",
+    "raw_names": [
+      "スマイルライフあく抜き不要糸こんにゃく黒200g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 2,
+    "first_purchased": "2026-02-20",
+    "last_purchased": "2026-02-20",
+    "avg_price": 178,
+    "min_price": 178,
+    "max_price": 178,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ さらさら仕上げすりごま白60g",
+    "display_name": "さらさら仕上げすりごま白60g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "60g",
+    "raw_names": [
+      "スマイルライフさらさら仕上げすりごま白60g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-21",
+    "last_purchased": "2025-02-21",
+    "avg_price": 148,
+    "min_price": 148,
+    "max_price": 148,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ すき焼き麩55g",
+    "display_name": "すき焼き麩55g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "55g",
+    "raw_names": [
+      "スマイルライフすき焼き麩55g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 168,
+    "min_price": 168,
+    "max_price": 168,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ たっぷり絹とうふ500g",
+    "display_name": "たっぷり絹とうふ500g",
+    "brand": "スマイルライフ",
+    "category": "豆腐・大豆製品",
+    "typical_weight": "500g",
+    "raw_names": [
+      "スマイルライフたっぷり絹とうふ500g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-07-16",
+    "last_purchased": "2025-07-16",
+    "avg_price": 108,
+    "min_price": 108,
+    "max_price": 108,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ たっぷり鍋とうふ500g",
+    "display_name": "たっぷり鍋とうふ500g",
+    "brand": "スマイルライフ",
+    "category": "豆腐・大豆製品",
+    "typical_weight": "500g",
+    "raw_names": [
+      "スマイルライフたっぷり鍋とうふ500g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-21",
+    "last_purchased": "2025-02-21",
+    "avg_price": 108,
+    "min_price": 108,
+    "max_price": 108,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ だいず水煮175g",
+    "display_name": "だいず水煮175g",
+    "brand": "スマイルライフ",
+    "category": "豆腐・大豆製品",
+    "typical_weight": "175g",
+    "raw_names": [
+      "スマイルライフだいず水煮175g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-09-26",
+    "last_purchased": "2025-09-26",
+    "avg_price": 119,
+    "min_price": 119,
+    "max_price": 119,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ とろ〜りとろけるヘルシーシュレッド200g",
+    "display_name": "とろ〜りとろけるヘルシーシュレッド200g",
+    "brand": "スマイルライフ",
+    "category": "乳製品",
+    "typical_weight": "200g",
+    "raw_names": [
+      "スマイルライフとろ〜りとろけるヘルシーシュレッド200g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 248,
+    "min_price": 248,
+    "max_price": 248,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ カットわかめ45g",
+    "display_name": "カットわかめ45g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "45g",
+    "raw_names": [
+      "スマイルライフカットわかめ45g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-04",
+    "last_purchased": "2025-03-04",
+    "avg_price": 248,
+    "min_price": 248,
+    "max_price": 248,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ コショー袋入り38g",
+    "display_name": "コショー袋入り38g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "38g",
+    "raw_names": [
+      "スマイルライフコショー袋入り38g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 208,
+    "min_price": 208,
+    "max_price": 208,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ ソフトパン粉180g",
+    "display_name": "ソフトパン粉180g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "180g",
+    "raw_names": [
+      "スマイルライフソフトパン粉180g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-09-26",
+    "last_purchased": "2025-09-26",
+    "avg_price": 98,
+    "min_price": 98,
+    "max_price": 98,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ デミグラスハンバーグ&オムライス1人前",
+    "display_name": "デミグラスハンバーグ&オムライス1人前",
+    "brand": "スマイルライフ",
+    "category": "冷凍食品",
+    "typical_weight": null,
+    "raw_names": [
+      "スマイルライフデミグラスハンバーグ&オムライス1人前[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-01-09",
+    "avg_price": 358,
+    "min_price": 358,
+    "max_price": 358,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ フライドポテトシューストリング250g",
+    "display_name": "フライドポテトシューストリング250g",
+    "brand": "スマイルライフ",
+    "category": "冷凍食品",
+    "typical_weight": "250g",
+    "raw_names": [
+      "スマイルライフフライドポテトシューストリング250g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 199,
+    "min_price": 199,
+    "max_price": 199,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ ホットケーキミックス200g×3袋",
+    "display_name": "ホットケーキミックス200g×3袋",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "200g×3",
+    "raw_names": [
+      "スマイルライフホットケーキミックス200g×3袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ ポテトチップスコンソメ60g",
+    "display_name": "ポテトチップスコンソメ60g",
+    "brand": "スマイルライフ",
+    "category": "インスタント・レトルト",
+    "typical_weight": "60g",
+    "raw_names": [
+      "スマイルライフポテトチップスコンソメ60g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 99,
+    "min_price": 99,
+    "max_price": 99,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ リサイクルトイレットペーパーシングル60m×12ロール",
+    "display_name": "リサイクルトイレットペーパーシングル60m×12ロール",
+    "brand": "スマイルライフ",
+    "category": "日用品",
+    "typical_weight": "60m×12ロール",
+    "raw_names": [
+      "スマイルライフリサイクルトイレットペーパーシングル60m×12ロール[外税10%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 348,
+    "min_price": 348,
+    "max_price": 348,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ ロースハム90g",
+    "display_name": "ロースハム90g",
+    "brand": "スマイルライフ",
+    "category": "肉類",
+    "typical_weight": "90g",
+    "raw_names": [
+      "スマイルライフロースハム90g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-18",
+    "last_purchased": "2025-05-18",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ 一番搾り純正ごま油400g",
+    "display_name": "一番搾り純正ごま油400g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "400g",
+    "raw_names": [
+      "スマイルライフ一番搾り純正ごま油400g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 498,
+    "min_price": 498,
+    "max_price": 498,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ 北海道3.7函館直送牛乳1000ml",
+    "display_name": "北海道3.7函館直送牛乳1000ml",
+    "brand": "スマイルライフ",
+    "category": "乳製品",
+    "typical_weight": "1000ml",
+    "raw_names": [
+      "スマイルライフ北海道3.7函館直送牛乳1000ml[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 248,
+    "min_price": 248,
+    "max_price": 248,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ 国内産あおさ粉10g",
+    "display_name": "国内産あおさ粉10g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "10g",
+    "raw_names": [
+      "スマイルライフ国内産あおさ粉10g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-03",
+    "last_purchased": "2025-02-03",
+    "avg_price": 118,
+    "min_price": 118,
+    "max_price": 118,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ 国産米油100%で揚げた京あげ1枚",
+    "display_name": "国産米油100%で揚げた京あげ1枚",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": null,
+    "raw_names": [
+      "スマイルライフ国産米油100%で揚げた京あげ1枚[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-28",
+    "last_purchased": "2025-03-28",
+    "avg_price": 98,
+    "min_price": 98,
+    "max_price": 98,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ 塩あじえだまめ400g",
+    "display_name": "塩あじえだまめ400g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "400g",
+    "raw_names": [
+      "スマイルライフ塩あじえだまめ400g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-28",
+    "last_purchased": "2025-03-28",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ 揚げ茄子乱切り300g",
+    "display_name": "揚げ茄子乱切り300g",
+    "brand": "スマイルライフ",
+    "category": "冷凍食品",
+    "typical_weight": "300g",
+    "raw_names": [
+      "スマイルライフ揚げ茄子乱切り300g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-10-16",
+    "last_purchased": "2025-10-16",
+    "avg_price": 278,
+    "min_price": 278,
+    "max_price": 278,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ 純粋はちみつ250g",
+    "display_name": "純粋はちみつ250g",
+    "brand": "スマイルライフ",
+    "category": "調味料",
+    "typical_weight": "250g",
+    "raw_names": [
+      "スマイルライフ純粋はちみつ250g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-11-21",
+    "last_purchased": "2025-11-21",
+    "avg_price": 348,
+    "min_price": 348,
+    "max_price": 348,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ 細切りチーズ110g",
+    "display_name": "細切りチーズ110g",
+    "brand": "スマイルライフ",
+    "category": "乳製品",
+    "typical_weight": "110g",
+    "raw_names": [
+      "スマイルライフ細切りチーズ110g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-12-01",
+    "last_purchased": "2025-12-01",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ 耳にやさしいソフトマスク小さめサイズ50枚",
+    "display_name": "耳にやさしいソフトマスク小さめサイズ50枚",
+    "brand": "スマイルライフ",
+    "category": "日用品",
+    "typical_weight": null,
+    "raw_names": [
+      "スマイルライフ耳にやさしいソフトマスク小さめサイズ50枚[外税10%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-31",
+    "last_purchased": "2025-01-31",
+    "avg_price": 880,
+    "min_price": 880,
+    "max_price": 880,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ 鶏肉と4種野菜の黒酢あん&押し麦入りごはん1人前",
+    "display_name": "鶏肉と4種野菜の黒酢あん&押し麦入りごはん1人前",
+    "brand": "スマイルライフ",
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "スマイルライフ鶏肉と4種野菜の黒酢あん&押し麦入りごはん1人前[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2025-10-30",
+    "avg_price": 358,
+    "min_price": 358,
+    "max_price": 358,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "スマイルライフ 麦茶500ml",
+    "display_name": "麦茶500ml",
+    "brand": "スマイルライフ",
+    "category": "飲料",
+    "typical_weight": "500ml",
+    "raw_names": [
+      "スマイルライフ麦茶500ml[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 68,
+    "min_price": 68,
+    "max_price": 68,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "タカナシ北海道純生クリーム35%200ml",
+    "display_name": "タカナシ北海道純生クリーム35%200ml",
+    "brand": null,
+    "category": "乳製品",
+    "typical_weight": "200ml",
+    "raw_names": [
+      "タカナシ北海道純生クリーム35%200ml[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 348,
+    "min_price": 348,
+    "max_price": 348,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "トマト1玉",
+    "display_name": "トマト1玉",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[愛知県産]トマト1玉[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 3,
+    "first_purchased": "2025-07-04",
+    "last_purchased": "2025-07-04",
+    "avg_price": 300,
+    "min_price": 300,
+    "max_price": 300,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ニチレイ えびとチーズのドリア2コ入",
+    "display_name": "えびとチーズのドリア2コ入",
+    "brand": "ニチレイ",
+    "category": "乳製品",
+    "typical_weight": "2コ入",
+    "raw_names": [
+      "ニチレイえびとチーズのドリア2コ入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-01-09",
+    "avg_price": 398,
+    "min_price": 398,
+    "max_price": 398,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ニチレイ フーズチキンライス450g",
+    "display_name": "フーズチキンライス450g",
+    "brand": "ニチレイ",
+    "category": "冷凍食品",
+    "typical_weight": "450g",
+    "raw_names": [
+      "ニチレイフーズチキンライス450g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-26",
+    "last_purchased": "2025-02-26",
+    "avg_price": 358,
+    "min_price": 358,
+    "max_price": 358,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ニュージーランド産南瓜400ｇ入1パック",
+    "display_name": "ニュージーランド産南瓜400ｇ入1パック",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "ニュージーランド産南瓜400ｇ入1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 196,
+    "min_price": 196,
+    "max_price": 196,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ノルレェイクイタリア産カットトマト400g",
+    "display_name": "ノルレェイクイタリア産カットトマト400g",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": "400g",
+    "raw_names": [
+      "ノルレェイクイタリア産カットトマト400g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-11-21",
+    "last_purchased": "2025-11-21",
+    "avg_price": 128,
+    "min_price": 128,
+    "max_price": 128,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ノルレェイクイタリア産完熟カットトマト400g",
+    "display_name": "ノルレェイクイタリア産完熟カットトマト400g",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": "400g",
+    "raw_names": [
+      "ノルレェイクイタリア産完熟カットトマト400g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 128,
+    "min_price": 128,
+    "max_price": 128,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ハウス おろし生しょうが160g",
+    "display_name": "おろし生しょうが160g",
+    "brand": "ハウス",
+    "category": "調味料",
+    "typical_weight": "160g",
+    "raw_names": [
+      "ハウスおろし生しょうが160g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-20",
+    "last_purchased": "2026-02-20",
+    "avg_price": 278,
+    "min_price": 278,
+    "max_price": 278,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ハウス こくまろカレー中辛140g",
+    "display_name": "こくまろカレー中辛140g",
+    "brand": "ハウス",
+    "category": "インスタント・レトルト",
+    "typical_weight": "140g",
+    "raw_names": [
+      "ハウスこくまろカレー中辛140g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-21",
+    "last_purchased": "2025-02-21",
+    "avg_price": 208,
+    "min_price": 208,
+    "max_price": 208,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ハウス 北海道シチュークリーム180g",
+    "display_name": "北海道シチュークリーム180g",
+    "brand": "ハウス",
+    "category": "インスタント・レトルト",
+    "typical_weight": "180g",
+    "raw_names": [
+      "ハウス北海道シチュークリーム180g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-31",
+    "last_purchased": "2025-01-31",
+    "avg_price": 258,
+    "min_price": 258,
+    "max_price": 258,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ハウス食品 バルメニューパエリア10.4g",
+    "display_name": "バルメニューパエリア10.4g",
+    "brand": "ハウス食品",
+    "category": "インスタント・レトルト",
+    "typical_weight": "10.4g",
+    "raw_names": [
+      "ハウス食品バルメニューパエリア10.4g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 236,
+    "min_price": 236,
+    "max_price": 236,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "パインパインアメ110g",
+    "display_name": "パインパインアメ110g",
+    "brand": null,
+    "category": "お菓子",
+    "typical_weight": "110g",
+    "raw_names": [
+      "パインパインアメ110g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-01-09",
+    "avg_price": 148,
+    "min_price": 148,
+    "max_price": 148,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "パスコ 超熟6枚",
+    "display_name": "超熟6枚",
+    "brand": "パスコ",
+    "category": "パン",
+    "typical_weight": null,
+    "raw_names": [
+      "パスコ超熟6枚[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 189,
+    "min_price": 189,
+    "max_price": 189,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "パプリカ(赤)1個",
+    "display_name": "パプリカ(赤)1個",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[オランダ産]パプリカ(赤)1個[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-10-16",
+    "last_purchased": "2025-10-16",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ヒガシマルしょうゆうすくち1l",
+    "display_name": "ヒガシマルしょうゆうすくち1l",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": "1l",
+    "raw_names": [
+      "ヒガシマルしょうゆうすくち1l[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-04-02",
+    "last_purchased": "2025-04-02",
+    "avg_price": 258,
+    "min_price": 258,
+    "max_price": 258,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ビオラル北海道産小麦粉で作ったホットケーキミックス400g",
+    "display_name": "ビオラル北海道産小麦粉で作ったホットケーキミックス400g",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": "400g",
+    "raw_names": [
+      "ビオラル北海道産小麦粉で作ったホットケーキミックス400g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-04",
+    "last_purchased": "2025-05-04",
+    "avg_price": 348,
+    "min_price": 348,
+    "max_price": 348,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ファンタ グレープ1.5l",
+    "display_name": "グレープ1.5l",
+    "brand": "ファンタ",
+    "category": "飲料",
+    "typical_weight": "1.5l",
+    "raw_names": [
+      "ファンタグレープ1.5l[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 158,
+    "min_price": 158,
+    "max_price": 158,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "フィリピン産スウィーティオバナナ1パック",
+    "display_name": "フィリピン産スウィーティオバナナ1パック",
+    "brand": null,
+    "category": "果物",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "フィリピン産スウィーティオバナナ1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-04",
+    "last_purchased": "2025-05-04",
+    "avg_price": 178,
+    "min_price": 178,
+    "max_price": 178,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ブラジル産若どりもも肉(解凍品)1枚230g",
+    "display_name": "ブラジル産若どりもも肉(解凍品)1枚230g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "230g",
+    "raw_names": [
+      "ブラジル産若どりもも肉(解凍品)1枚230g(100g当たり88円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-31",
+    "last_purchased": "2025-01-31",
+    "avg_price": 202,
+    "min_price": 202,
+    "max_price": 202,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ポッカサッポロおうちスープコーン192g",
+    "display_name": "ポッカサッポロおうちスープコーン192g",
+    "brand": null,
+    "category": "インスタント・レトルト",
+    "typical_weight": "192g",
+    "raw_names": [
+      "ポッカサッポロおうちスープコーン192g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 438,
+    "min_price": 438,
+    "max_price": 438,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ポッカサッポロポッカレモン100450ml",
+    "display_name": "ポッカサッポロポッカレモン100450ml",
+    "brand": null,
+    "category": "果物",
+    "typical_weight": "100450ml",
+    "raw_names": [
+      "ポッカサッポロポッカレモン100450ml[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 328,
+    "min_price": 328,
+    "max_price": 328,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "マルちゃん正麺味噌味5食パック",
+    "display_name": "マルちゃん正麺味噌味5食パック",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": null,
+    "raw_names": [
+      "マルちゃん正麺味噌味5食パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-04",
+    "last_purchased": "2025-03-04",
+    "avg_price": 358,
+    "min_price": 358,
+    "max_price": 358,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "マルちゃん焼そば3人前",
+    "display_name": "マルちゃん焼そば3人前",
+    "brand": null,
+    "category": "麺類",
+    "typical_weight": null,
+    "raw_names": [
+      "マルちゃん焼そば3人前[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-01-09",
+    "avg_price": 189,
+    "min_price": 189,
+    "max_price": 189,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "マルハニチロ北海道のいわし味噌煮150g",
+    "display_name": "マルハニチロ北海道のいわし味噌煮150g",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "150g",
+    "raw_names": [
+      "マルハニチロ北海道のいわし味噌煮150g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 2,
+    "first_purchased": "2025-09-26",
+    "last_purchased": "2025-09-26",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "マ・マー ザ・パスタ贅沢野菜オクラとなすのペペロンチーニ1人前",
+    "display_name": "ザ・パスタ贅沢野菜オクラとなすのペペロンチーニ1人前",
+    "brand": "マ・マー",
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "マ・マーザ・パスタ贅沢野菜オクラとなすのペペロンチーニ1人前[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 258,
+    "min_price": 258,
+    "max_price": 258,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ミツカン 味ぽん500ml",
+    "display_name": "味ぽん500ml",
+    "brand": "ミツカン",
+    "category": "調味料",
+    "typical_weight": "500ml",
+    "raw_names": [
+      "ミツカン味ぽん500ml[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2025-05-23",
+    "avg_price": 268,
+    "min_price": 268,
+    "max_price": 268,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "メキシコ産アスパラ1束",
+    "display_name": "メキシコ産アスパラ1束",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "メキシコ産アスパラ1束[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "メキシコ産南瓜",
+    "display_name": "メキシコ産南瓜",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "メキシコ産南瓜[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-10",
+    "last_purchased": "2026-02-10",
+    "avg_price": 196,
+    "min_price": 196,
+    "max_price": 196,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ヤマザキビスケット ラングドシャクッキー31枚×2パック入",
+    "display_name": "ラングドシャクッキー31枚×2パック入",
+    "brand": "ヤマザキビスケット",
+    "category": "お菓子",
+    "typical_weight": "2パック",
+    "raw_names": [
+      "ヤマザキビスケットラングドシャクッキー31枚×2パック入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 278,
+    "min_price": 278,
+    "max_price": 278,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ヤマザキロイヤルブレッド山型6枚",
+    "display_name": "ヤマザキロイヤルブレッド山型6枚",
+    "brand": null,
+    "category": "パン",
+    "typical_weight": null,
+    "raw_names": [
+      "ヤマザキロイヤルブレッド山型6枚[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-03-20",
+    "last_purchased": "2026-03-20",
+    "avg_price": 169,
+    "min_price": 169,
+    "max_price": 169,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ヨコオ群馬の生芋糸こんにゃく200g",
+    "display_name": "ヨコオ群馬の生芋糸こんにゃく200g",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": "200g",
+    "raw_names": [
+      "ヨコオ群馬の生芋糸こんにゃく200g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 2,
+    "first_purchased": "2025-07-04",
+    "last_purchased": "2025-07-04",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ライフオリジナル/久世福商店毎日だし使用！塩銀鮭(甘口)2切入",
+    "display_name": "ライフオリジナル/久世福商店毎日だし使用！塩銀鮭(甘口)2切入",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "2切入",
+    "raw_names": [
+      "ライフオリジナル/久世福商店毎日だし使用！塩銀鮭(甘口)2切入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2025-05-23",
+    "avg_price": 498,
+    "min_price": 498,
+    "max_price": 498,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ライフフーズ 台湾産ほうれん草200g",
+    "display_name": "台湾産ほうれん草200g",
+    "brand": "ライフフーズ",
+    "category": "冷凍食品",
+    "typical_weight": "200g",
+    "raw_names": [
+      "ライフフーズ台湾産ほうれん草200g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 228,
+    "min_price": 228,
+    "max_price": 228,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ロッテ コアラのマーチいちご48g",
+    "display_name": "コアラのマーチいちご48g",
+    "brand": "ロッテ",
+    "category": "果物",
+    "typical_weight": "48g",
+    "raw_names": [
+      "ロッテコアラのマーチいちご48g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-04-17",
+    "last_purchased": "2025-04-17",
+    "avg_price": 99,
+    "min_price": 99,
+    "max_price": 99,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "ロッテ コアラのマーチチョコ48g",
+    "display_name": "コアラのマーチチョコ48g",
+    "brand": "ロッテ",
+    "category": "お菓子",
+    "typical_weight": "48g",
+    "raw_names": [
+      "ロッテコアラのマーチチョコ48g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 3,
+    "first_purchased": "2025-04-17",
+    "last_purchased": "2025-04-17",
+    "avg_price": 297,
+    "min_price": 297,
+    "max_price": 297,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "三陸産MEL認証塩銀鮭(甘口)2切入",
+    "display_name": "三陸産MEL認証塩銀鮭(甘口)2切入",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "2切入",
+    "raw_names": [
+      "三陸産MEL認証塩銀鮭(甘口)2切入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-11-21",
+    "last_purchased": "2025-11-21",
+    "avg_price": 398,
+    "min_price": 398,
+    "max_price": 398,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "丸大食品 チキンナゲット260g",
+    "display_name": "チキンナゲット260g",
+    "brand": "丸大食品",
+    "category": "肉類",
+    "typical_weight": "260g",
+    "raw_names": [
+      "丸大食品チキンナゲット260g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 268,
+    "min_price": 268,
+    "max_price": 268,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "亀田製菓 亀田の柿の種6袋詰180g",
+    "display_name": "亀田の柿の種6袋詰180g",
+    "brand": "亀田製菓",
+    "category": "お菓子",
+    "typical_weight": "180g",
+    "raw_names": [
+      "亀田製菓亀田の柿の種6袋詰180g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 238,
+    "min_price": 238,
+    "max_price": 238,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "京都タンパク京都の焼350g",
+    "display_name": "京都タンパク京都の焼350g",
+    "brand": null,
+    "category": "加工食品",
+    "typical_weight": "350g",
+    "raw_names": [
+      "京都タンパク京都の焼350g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-20",
+    "last_purchased": "2026-02-20",
+    "avg_price": 139,
+    "min_price": 139,
+    "max_price": 139,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "京都市指定燃やすごみ袋中２０Ｌ",
+    "display_name": "京都市指定燃やすごみ袋中２０Ｌ",
+    "brand": null,
+    "category": "日用品",
+    "typical_weight": null,
+    "raw_names": [
+      "京都市指定燃やすごみ袋中２０Ｌ[内税10%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 400,
+    "min_price": 400,
+    "max_price": 400,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "京都市指定資源ごみ袋小２０Ｌ",
+    "display_name": "京都市指定資源ごみ袋小２０Ｌ",
+    "brand": null,
+    "category": "日用品",
+    "typical_weight": null,
+    "raw_names": [
+      "京都市指定資源ごみ袋小２０Ｌ[内税10%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 50,
+    "min_price": 50,
+    "max_price": 50,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "京都産他きく菜1袋",
+    "display_name": "京都産他きく菜1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "京都産他きく菜1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-20",
+    "last_purchased": "2026-02-20",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "京都産他フリルレタス1袋",
+    "display_name": "京都産他フリルレタス1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "京都産他フリルレタス1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-28",
+    "last_purchased": "2025-03-28",
+    "avg_price": 178,
+    "min_price": 178,
+    "max_price": 178,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "伊藤ハムグランドアルトバイエルン2コ束234g入",
+    "display_name": "伊藤ハムグランドアルトバイエルン2コ束234g入",
+    "brand": null,
+    "category": "加工食品",
+    "typical_weight": "234g",
+    "raw_names": [
+      "伊藤ハムグランドアルトバイエルン2コ束234g入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2025-10-30",
+    "avg_price": 378,
+    "min_price": 378,
+    "max_price": 378,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "伊藤園 香り薫るむぎ茶ティーバッグ54袋入",
+    "display_name": "香り薫るむぎ茶ティーバッグ54袋入",
+    "brand": "伊藤園",
+    "category": "飲料",
+    "typical_weight": "54袋入",
+    "raw_names": [
+      "伊藤園香り薫るむぎ茶ティーバッグ54袋入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-01-08",
+    "last_purchased": "2026-01-08",
+    "avg_price": 218,
+    "min_price": 218,
+    "max_price": 218,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "伯方塩業 伯方の塩1kg",
+    "display_name": "伯方の塩1kg",
+    "brand": "伯方塩業",
+    "category": "調味料",
+    "typical_weight": "1kg",
+    "raw_names": [
+      "伯方塩業伯方の塩1kg[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-20",
+    "last_purchased": "2026-02-20",
+    "avg_price": 398,
+    "min_price": 398,
+    "max_price": 398,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "佐賀産他モロヘイヤ1袋",
+    "display_name": "佐賀産他モロヘイヤ1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "佐賀産他モロヘイヤ1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-07-16",
+    "last_purchased": "2025-07-16",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "共立 ベーキングパウダーアルミフリー10g×3袋",
+    "display_name": "ベーキングパウダーアルミフリー10g×3袋",
+    "brand": "共立",
+    "category": "調味料",
+    "typical_weight": "10g×3",
+    "raw_names": [
+      "共立ベーキングパウダーアルミフリー10g×3袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-20",
+    "last_purchased": "2025-03-20",
+    "avg_price": 128,
+    "min_price": 128,
+    "max_price": 128,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "冷凍えび・いかミックス250g1パック",
+    "display_name": "冷凍えび・いかミックス250g1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "250g",
+    "raw_names": [
+      "冷凍えび・いかミックス250g1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 398,
+    "min_price": 398,
+    "max_price": 398,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "冷凍大きな背わた取りむきえび200g入1パック",
+    "display_name": "冷凍大きな背わた取りむきえび200g入1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "200g",
+    "raw_names": [
+      "冷凍大きな背わた取りむきえび200g入1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-28",
+    "last_purchased": "2025-03-28",
+    "avg_price": 498,
+    "min_price": 498,
+    "max_price": 498,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "北海道産よくねたいも(きたかむい)1袋",
+    "display_name": "北海道産よくねたいも(きたかむい)1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "北海道産よくねたいも(きたかむい)1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-18",
+    "last_purchased": "2025-05-18",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "北海道産インカのめざめ1袋",
+    "display_name": "北海道産インカのめざめ1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "北海道産インカのめざめ1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-04-17",
+    "last_purchased": "2025-04-17",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "北海道産他ピーマン(大袋)",
+    "display_name": "北海道産他ピーマン(大袋)",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "北海道産他ピーマン(大袋)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-18",
+    "last_purchased": "2025-05-18",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "北海道産他ミニトマト(大パック)",
+    "display_name": "北海道産他ミニトマト(大パック)",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "北海道産他ミニトマト(大パック)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2025-10-30",
+    "avg_price": 358,
+    "min_price": 358,
+    "max_price": 358,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "北海道産他洋にんじん【1本】1袋",
+    "display_name": "北海道産他洋にんじん【1本】1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "北海道産他洋にんじん【1本】1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-31",
+    "last_purchased": "2025-01-31",
+    "avg_price": 138,
+    "min_price": 138,
+    "max_price": 138,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "北海道産他玉ねぎ【3コ】1袋",
+    "display_name": "北海道産他玉ねぎ【3コ】1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "北海道産他玉ねぎ【3コ】1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-04-02",
+    "last_purchased": "2025-04-02",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "北海道産大正メークイン1袋",
+    "display_name": "北海道産大正メークイン1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "北海道産大正メークイン1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-09-26",
+    "last_purchased": "2025-09-26",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "名城焼そば(ソース付)三人前",
+    "display_name": "名城焼そば(ソース付)三人前",
+    "brand": null,
+    "category": "麺類",
+    "typical_weight": null,
+    "raw_names": [
+      "名城焼そば(ソース付)三人前[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-12-01",
+    "last_purchased": "2025-12-01",
+    "avg_price": 199,
+    "min_price": 199,
+    "max_price": 199,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "味の素 アジシオ300g",
+    "display_name": "アジシオ300g",
+    "brand": "味の素",
+    "category": "調味料",
+    "typical_weight": "300g",
+    "raw_names": [
+      "味の素アジシオ300g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-07-16",
+    "last_purchased": "2025-07-16",
+    "avg_price": 228,
+    "min_price": 228,
+    "max_price": 228,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "味の素 クックドゥ酢豚用140g",
+    "display_name": "クックドゥ酢豚用140g",
+    "brand": "味の素",
+    "category": "調味料",
+    "typical_weight": "140g",
+    "raw_names": [
+      "味の素クックドゥ酢豚用140g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-10",
+    "last_purchased": "2025-03-10",
+    "avg_price": 158,
+    "min_price": 158,
+    "max_price": 158,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "味の素 コンソメ顆粒50g",
+    "display_name": "コンソメ顆粒50g",
+    "brand": "味の素",
+    "category": "インスタント・レトルト",
+    "typical_weight": "50g",
+    "raw_names": [
+      "味の素コンソメ顆粒50g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 256,
+    "min_price": 256,
+    "max_price": 256,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "味の素 ピュアセレクトマヨネーズ400g",
+    "display_name": "ピュアセレクトマヨネーズ400g",
+    "brand": "味の素",
+    "category": "調味料",
+    "typical_weight": "400g",
+    "raw_names": [
+      "味の素ピュアセレクトマヨネーズ400g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-03",
+    "last_purchased": "2025-02-03",
+    "avg_price": 238,
+    "min_price": 238,
+    "max_price": 238,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "味の素 丸鶏がらスープ50g",
+    "display_name": "丸鶏がらスープ50g",
+    "brand": "味の素",
+    "category": "肉類",
+    "typical_weight": "50g",
+    "raw_names": [
+      "味の素丸鶏がらスープ50g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-26",
+    "last_purchased": "2025-02-26",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "和歌山産他甘さたっぷりミニトマト(優糖星)1パック",
+    "display_name": "和歌山産他甘さたっぷりミニトマト(優糖星)1パック",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "和歌山産他甘さたっぷりミニトマト(優糖星)1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2025-05-23",
+    "avg_price": 258,
+    "min_price": 258,
+    "max_price": 258,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産しらすレトルト20g×2P入1パック",
+    "display_name": "国内産しらすレトルト20g×2P入1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "20g×2",
+    "raw_names": [
+      "国内産しらすレトルト20g×2P入1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-07-04",
+    "last_purchased": "2025-07-04",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産若どりささみ２２０ｇ",
+    "display_name": "国内産若どりささみ２２０ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "国内産若どりささみ２２０ｇ[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 2,
+    "first_purchased": "2025-11-13",
+    "last_purchased": "2025-11-13",
+    "avg_price": 842,
+    "min_price": 842,
+    "max_price": 842,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産若どりささみ２６０ｇ",
+    "display_name": "国内産若どりささみ２６０ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "国内産若どりささみ２６０ｇ[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-10",
+    "last_purchased": "2026-02-10",
+    "avg_price": 472,
+    "min_price": 472,
+    "max_price": 472,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産若どりむね挽肉(解凍)230g",
+    "display_name": "国内産若どりむね挽肉(解凍)230g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "230g",
+    "raw_names": [
+      "国内産若どりむね挽肉(解凍)230g(100g当たり108円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-21",
+    "last_purchased": "2025-02-21",
+    "avg_price": 248,
+    "min_price": 248,
+    "max_price": 248,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産若どりもも挽肉(解凍)100g",
+    "display_name": "国内産若どりもも挽肉(解凍)100g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "100g",
+    "raw_names": [
+      "国内産若どりもも挽肉(解凍)100g(100g当たり178円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-07-04",
+    "last_purchased": "2025-07-04",
+    "avg_price": 178,
+    "min_price": 178,
+    "max_price": 178,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産若どりもも挽肉(解凍)140g",
+    "display_name": "国内産若どりもも挽肉(解凍)140g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "140g",
+    "raw_names": [
+      "国内産若どりもも挽肉(解凍)140g(100g当たり178円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-09-26",
+    "last_purchased": "2025-09-26",
+    "avg_price": 249,
+    "min_price": 249,
+    "max_price": 249,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産若どりもも肉２枚５００ｇ",
+    "display_name": "国内産若どりもも肉２枚５００ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "国内産若どりもも肉２枚５００ｇ[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2025-10-30",
+    "avg_price": 765,
+    "min_price": 765,
+    "max_price": 765,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産若どり手羽元４４０ｇ",
+    "display_name": "国内産若どり手羽元４４０ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "国内産若どり手羽元４４０ｇ[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-11-21",
+    "last_purchased": "2025-11-21",
+    "avg_price": 431,
+    "min_price": 431,
+    "max_price": 431,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産若どり手羽先400g",
+    "display_name": "国内産若どり手羽先400g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "400g",
+    "raw_names": [
+      "国内産若どり手羽先400g(100g当たり108円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-31",
+    "last_purchased": "2025-01-31",
+    "avg_price": 432,
+    "min_price": 432,
+    "max_price": 432,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産若どり筋なしささみ（加熱用）２２０ｇ",
+    "display_name": "国内産若どり筋なしささみ（加熱用）２２０ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "国内産若どり筋なしささみ（加熱用）２２０ｇ[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2025-10-30",
+    "avg_price": 409,
+    "min_price": 409,
+    "max_price": 409,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産豚肉「極」うす切りセット(ロース・バラ)280g",
+    "display_name": "国内産豚肉「極」うす切りセット(ロース・バラ)280g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "280g",
+    "raw_names": [
+      "国内産豚肉「極」うす切りセット(ロース・バラ)280g(100g当たり315円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-04",
+    "last_purchased": "2025-05-04",
+    "avg_price": 880,
+    "min_price": 880,
+    "max_price": 880,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産豚肉こま切れ320g",
+    "display_name": "国内産豚肉こま切れ320g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "320g",
+    "raw_names": [
+      "国内産豚肉こま切れ320g(100g当たり158円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-28",
+    "last_purchased": "2025-03-28",
+    "avg_price": 505,
+    "min_price": 505,
+    "max_price": 505,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産豚肉バラお好み焼用115g",
+    "display_name": "国内産豚肉バラお好み焼用115g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "115g",
+    "raw_names": [
+      "国内産豚肉バラお好み焼用115g(100g当たり278円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-21",
+    "last_purchased": "2025-02-21",
+    "avg_price": 319,
+    "min_price": 319,
+    "max_price": 319,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産豚肉バラ切りおとし145g",
+    "display_name": "国内産豚肉バラ切りおとし145g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "145g",
+    "raw_names": [
+      "国内産豚肉バラ切りおとし145g(100g当たり288円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-10-16",
+    "last_purchased": "2025-10-16",
+    "avg_price": 417,
+    "min_price": 417,
+    "max_price": 417,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産豚肉バラ切りおとし155g",
+    "display_name": "国内産豚肉バラ切りおとし155g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "155g",
+    "raw_names": [
+      "国内産豚肉バラ切りおとし155g(100g当たり298円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-18",
+    "last_purchased": "2025-05-18",
+    "avg_price": 461,
+    "min_price": 461,
+    "max_price": 461,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産豚肉モモ「極」うす切り１８０ｇ",
+    "display_name": "国内産豚肉モモ「極」うす切り１８０ｇ",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": null,
+    "raw_names": [
+      "国内産豚肉モモ「極」うす切り１８０ｇ[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2025-10-30",
+    "avg_price": 425,
+    "min_price": 425,
+    "max_price": 425,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産豚肉ロース「極」うす切り180g",
+    "display_name": "国内産豚肉ロース「極」うす切り180g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "180g",
+    "raw_names": [
+      "国内産豚肉ロース「極」うす切り180g(100g当たり248円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-20",
+    "last_purchased": "2025-03-20",
+    "avg_price": 446,
+    "min_price": 446,
+    "max_price": 446,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国内産豚肉肩ロース切りおとし215g",
+    "display_name": "国内産豚肉肩ロース切りおとし215g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "215g",
+    "raw_names": [
+      "国内産豚肉肩ロース切りおとし215g(100g当たり288円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2025-05-23",
+    "avg_price": 619,
+    "min_price": 619,
+    "max_price": 619,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "国産鶏ももねぎま串(冷凍)10本300g1パック",
+    "display_name": "国産鶏ももねぎま串(冷凍)10本300g1パック",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "300g",
+    "raw_names": [
+      "国産鶏ももねぎま串(冷凍)10本300g1パック(100g当たり233円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2025-05-23",
+    "avg_price": 698,
+    "min_price": 698,
+    "max_price": 698,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "大きなサラダえび(生食用・解凍・養殖)80g",
+    "display_name": "大きなサラダえび(生食用・解凍・養殖)80g",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "80g",
+    "raw_names": [
+      "大きなサラダえび(生食用・解凍・養殖)80g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-20",
+    "last_purchased": "2026-02-20",
+    "avg_price": 342,
+    "min_price": 342,
+    "max_price": 342,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "大塚製薬オロナミンCドリンク120ml",
+    "display_name": "大塚製薬オロナミンCドリンク120ml",
+    "brand": null,
+    "category": "飲料",
+    "typical_weight": "120ml",
+    "raw_names": [
+      "大塚製薬オロナミンCドリンク120ml[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 5,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2025-05-23",
+    "avg_price": 545,
+    "min_price": 545,
+    "max_price": 545,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "大塚製薬ポカリスエット500ml",
+    "display_name": "大塚製薬ポカリスエット500ml",
+    "brand": null,
+    "category": "飲料",
+    "typical_weight": "500ml",
+    "raw_names": [
+      "大塚製薬ポカリスエット500ml[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 2,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 238,
+    "min_price": 238,
+    "max_price": 238,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "太子食品日光国産油あげ2枚入",
+    "display_name": "太子食品日光国産油あげ2枚入",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": "2枚入",
+    "raw_names": [
+      "太子食品日光国産油あげ2枚入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-04",
+    "last_purchased": "2025-05-04",
+    "avg_price": 148,
+    "min_price": 148,
+    "max_price": 148,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "宝 りんごのバタービスケット115g",
+    "display_name": "りんごのバタービスケット115g",
+    "brand": "宝",
+    "category": "乳製品",
+    "typical_weight": "115g",
+    "raw_names": [
+      "宝りんごのバタービスケット115g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-03",
+    "last_purchased": "2025-02-03",
+    "avg_price": 228,
+    "min_price": 228,
+    "max_price": 228,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "宮崎産他ピーマン【適量】1袋",
+    "display_name": "宮崎産他ピーマン【適量】1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "宮崎産他ピーマン【適量】1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-10",
+    "last_purchased": "2025-03-10",
+    "avg_price": 100,
+    "min_price": 100,
+    "max_price": 100,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "広島産他レモン1個",
+    "display_name": "広島産他レモン1個",
+    "brand": null,
+    "category": "果物",
+    "typical_weight": null,
+    "raw_names": [
+      "広島産他レモン1個[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-07",
+    "last_purchased": "2026-02-07",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "徳島産生しいたけ(菌床)1パック",
+    "display_name": "徳島産生しいたけ(菌床)1パック",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "徳島産生しいたけ(菌床)1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-28",
+    "last_purchased": "2025-03-28",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "愛知産他キャベツ1/4切",
+    "display_name": "愛知産他キャベツ1/4切",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "愛知産他キャベツ1/4切[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-01-09",
+    "avg_price": 178,
+    "min_price": 178,
+    "max_price": 178,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "振り塩銀鮭（甘口・解凍・養殖）2切",
+    "display_name": "振り塩銀鮭（甘口・解凍・養殖）2切",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": null,
+    "raw_names": [
+      "振り塩銀鮭（甘口・解凍・養殖）2切[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-10-30",
+    "last_purchased": "2025-10-30",
+    "avg_price": 396,
+    "min_price": 396,
+    "max_price": 396,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "日清 もちっと生パスタ完熟トマトのソース1人前",
+    "display_name": "もちっと生パスタ完熟トマトのソース1人前",
+    "brand": "日清",
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "日清もちっと生パスタ完熟トマトのソース1人前[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-24",
+    "last_purchased": "2026-02-24",
+    "avg_price": 199,
+    "min_price": 199,
+    "max_price": 199,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "日清 スパ王プレミアム海の幸ペスカトーレ1人前",
+    "display_name": "スパ王プレミアム海の幸ペスカトーレ1人前",
+    "brand": "日清",
+    "category": "麺類",
+    "typical_weight": null,
+    "raw_names": [
+      "日清スパ王プレミアム海の幸ペスカトーレ1人前[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-04-17",
+    "last_purchased": "2025-04-17",
+    "avg_price": 199,
+    "min_price": 199,
+    "max_price": 199,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "日清 ヨークピルクル400910ml",
+    "display_name": "ヨークピルクル400910ml",
+    "brand": "日清",
+    "category": "乳製品",
+    "typical_weight": "400910ml",
+    "raw_names": [
+      "日清ヨークピルクル400910ml[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-21",
+    "last_purchased": "2025-02-21",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "日清 製粉ウェルナマ・マーRICH−NA金時鯛と明太子のおだしパスタ1人前",
+    "display_name": "製粉ウェルナマ・マーRICH−NA金時鯛と明太子のおだしパスタ1人前",
+    "brand": "日清",
+    "category": "麺類",
+    "typical_weight": null,
+    "raw_names": [
+      "日清製粉ウェルナマ・マーRICH−NA金時鯛と明太子のおだしパスタ1人前[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-04-17",
+    "last_purchased": "2025-04-17",
+    "avg_price": 258,
+    "min_price": 258,
+    "max_price": 258,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "明治ブルガリアヨーグルトアロエ70g×4",
+    "display_name": "明治ブルガリアヨーグルトアロエ70g×4",
+    "brand": null,
+    "category": "乳製品",
+    "typical_weight": "70g×4",
+    "raw_names": [
+      "明治ブルガリアヨーグルトアロエ70g×4[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-07-04",
+    "last_purchased": "2025-07-04",
+    "avg_price": 159,
+    "min_price": 159,
+    "max_price": 159,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "明治ポイフル53g",
+    "display_name": "明治ポイフル53g",
+    "brand": null,
+    "category": "お菓子",
+    "typical_weight": "53g",
+    "raw_names": [
+      "明治ポイフル53g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 148,
+    "min_price": 148,
+    "max_price": 148,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "昭和 おいしく焼ける魔法のお好み焼粉100g×4袋",
+    "display_name": "おいしく焼ける魔法のお好み焼粉100g×4袋",
+    "brand": "昭和",
+    "category": "調味料",
+    "typical_weight": "100g×4",
+    "raw_names": [
+      "昭和おいしく焼ける魔法のお好み焼粉100g×4袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "昭和 スパゲッティ1.6mm1kg",
+    "display_name": "スパゲッティ1.6mm1kg",
+    "brand": "昭和",
+    "category": "麺類",
+    "typical_weight": "1kg",
+    "raw_names": [
+      "昭和スパゲッティ1.6mm1kg[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2025-05-23",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "李錦記甜麺醤チューブ入り90g",
+    "display_name": "李錦記甜麺醤チューブ入り90g",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": "90g",
+    "raw_names": [
+      "李錦記甜麺醤チューブ入り90g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-01-09",
+    "avg_price": 248,
+    "min_price": 248,
+    "max_price": 248,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "李錦記豆板醤チューブ入り85g",
+    "display_name": "李錦記豆板醤チューブ入り85g",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": "85g",
+    "raw_names": [
+      "李錦記豆板醤チューブ入り85g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-01-09",
+    "avg_price": 228,
+    "min_price": 228,
+    "max_price": 228,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "森永おいしい牛乳1000ml",
+    "display_name": "森永おいしい牛乳1000ml",
+    "brand": null,
+    "category": "乳製品",
+    "typical_weight": "1000ml",
+    "raw_names": [
+      "森永おいしい牛乳1000ml[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-26",
+    "last_purchased": "2025-02-26",
+    "avg_price": 218,
+    "min_price": 218,
+    "max_price": 218,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "森永製菓アイスボックス1コ",
+    "display_name": "森永製菓アイスボックス1コ",
+    "brand": null,
+    "category": "お菓子",
+    "typical_weight": null,
+    "raw_names": [
+      "森永製菓アイスボックス1コ[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2025-05-23",
+    "avg_price": 109,
+    "min_price": 109,
+    "max_price": 109,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "横山食品餅入りがんも70g",
+    "display_name": "横山食品餅入りがんも70g",
+    "brand": null,
+    "category": "豆腐・大豆製品",
+    "typical_weight": "70g",
+    "raw_names": [
+      "横山食品餅入りがんも70g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-26",
+    "last_purchased": "2025-02-26",
+    "avg_price": 169,
+    "min_price": 169,
+    "max_price": 169,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "永谷園 さけ茶づけ6袋入",
+    "display_name": "さけ茶づけ6袋入",
+    "brand": "永谷園",
+    "category": "加工食品",
+    "typical_weight": "6袋入",
+    "raw_names": [
+      "永谷園さけ茶づけ6袋入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-11-13",
+    "last_purchased": "2025-11-13",
+    "avg_price": 248,
+    "min_price": 248,
+    "max_price": 248,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "永谷園 生みそタイプひるげ10食入",
+    "display_name": "生みそタイプひるげ10食入",
+    "brand": "永谷園",
+    "category": "インスタント・レトルト",
+    "typical_weight": "10食入",
+    "raw_names": [
+      "永谷園生みそタイプひるげ10食入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-06-02",
+    "last_purchased": "2025-06-02",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "活じめぶり切身（養殖）2切",
+    "display_name": "活じめぶり切身（養殖）2切",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": null,
+    "raw_names": [
+      "活じめぶり切身（養殖）2切[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-07",
+    "last_purchased": "2026-02-07",
+    "avg_price": 557,
+    "min_price": 557,
+    "max_price": 557,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "活じめぶり切身（養殖）3切",
+    "display_name": "活じめぶり切身（養殖）3切",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": null,
+    "raw_names": [
+      "活じめぶり切身（養殖）3切[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-20",
+    "last_purchased": "2025-03-20",
+    "avg_price": 859,
+    "min_price": 859,
+    "max_price": 859,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "炭火焼かつおたたきお造り７切入",
+    "display_name": "炭火焼かつおたたきお造り７切入",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "７切入",
+    "raw_names": [
+      "炭火焼かつおたたきお造り７切入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-11-13",
+    "last_purchased": "2025-11-13",
+    "avg_price": 358,
+    "min_price": 358,
+    "max_price": 358,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "熊本産他ミニトマト(大パック)",
+    "display_name": "熊本産他ミニトマト(大パック)",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "熊本産他ミニトマト(大パック)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-04-02",
+    "last_purchased": "2025-04-02",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "玉ねぎ(小玉)【大ネット】1袋",
+    "display_name": "玉ねぎ(小玉)【大ネット】1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "[北海道産]玉ねぎ(小玉)【大ネット】1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-07",
+    "last_purchased": "2026-02-07",
+    "avg_price": 398,
+    "min_price": 398,
+    "max_price": 398,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "玉子M6コ入",
+    "display_name": "玉子M6コ入",
+    "brand": null,
+    "category": "卵",
+    "typical_weight": "6コ入",
+    "raw_names": [
+      "玉子M6コ入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-12-01",
+    "last_purchased": "2025-12-01",
+    "avg_price": 189,
+    "min_price": 189,
+    "max_price": 189,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "生たら切身(加熱用)2切入1パック",
+    "display_name": "生たら切身(加熱用)2切入1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "2切入",
+    "raw_names": [
+      "生たら切身(加熱用)2切入1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-11-13",
+    "last_purchased": "2025-11-13",
+    "avg_price": 447,
+    "min_price": 447,
+    "max_price": 447,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "生たら皮なし切身(加熱用)2切入1パック",
+    "display_name": "生たら皮なし切身(加熱用)2切入1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "2切入",
+    "raw_names": [
+      "生たら皮なし切身(加熱用)2切入1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-20",
+    "last_purchased": "2026-02-20",
+    "avg_price": 447,
+    "min_price": 447,
+    "max_price": 447,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "生たら皮なし切身(加熱用)3切入1パック",
+    "display_name": "生たら皮なし切身(加熱用)3切入1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "3切入",
+    "raw_names": [
+      "生たら皮なし切身(加熱用)3切入1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-03-20",
+    "last_purchased": "2026-03-20",
+    "avg_price": 715,
+    "min_price": 715,
+    "max_price": 715,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "男前豆腐店おとこまえ京まろとうふ100g×4",
+    "display_name": "男前豆腐店おとこまえ京まろとうふ100g×4",
+    "brand": null,
+    "category": "豆腐・大豆製品",
+    "typical_weight": "100g×4",
+    "raw_names": [
+      "男前豆腐店おとこまえ京まろとうふ100g×4[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2025-05-23",
+    "avg_price": 119,
+    "min_price": 119,
+    "max_price": 119,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "秋田県産あきたこまち５ｋｇ",
+    "display_name": "秋田県産あきたこまち５ｋｇ",
+    "brand": null,
+    "category": "米・穀類",
+    "typical_weight": null,
+    "raw_names": [
+      "秋田県産あきたこまち５ｋｇ[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-07-16",
+    "last_purchased": "2025-07-16",
+    "avg_price": 3980,
+    "min_price": 3980,
+    "max_price": 3980,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "縞ほっけ花藻塩昆布2枚1パック",
+    "display_name": "縞ほっけ花藻塩昆布2枚1パック",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "縞ほっけ花藻塩昆布2枚1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-07-04",
+    "last_purchased": "2025-07-04",
+    "avg_price": 398,
+    "min_price": 398,
+    "max_price": 398,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "西宮食糧大吟醸酒粕300g",
+    "display_name": "西宮食糧大吟醸酒粕300g",
+    "brand": null,
+    "category": "調味料",
+    "typical_weight": "300g",
+    "raw_names": [
+      "西宮食糧大吟醸酒粕300g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-04",
+    "last_purchased": "2025-05-04",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "解凍むきえび(養殖)140g入",
+    "display_name": "解凍むきえび(養殖)140g入",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "140g",
+    "raw_names": [
+      "解凍むきえび(養殖)140g入[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-11-21",
+    "last_purchased": "2025-11-21",
+    "avg_price": 361,
+    "min_price": 361,
+    "max_price": 361,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "釜揚げしらす70g入1パック",
+    "display_name": "釜揚げしらす70g入1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "70g",
+    "raw_names": [
+      "釜揚げしらす70g入1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 2,
+    "first_purchased": "2026-03-09",
+    "last_purchased": "2026-03-09",
+    "avg_price": 716,
+    "min_price": 716,
+    "max_price": 716,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "銀鮭皮付き(加熱用・解凍・養殖)2切1パック",
+    "display_name": "銀鮭皮付き(加熱用・解凍・養殖)2切1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "銀鮭皮付き(加熱用・解凍・養殖)2切1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 417,
+    "min_price": 417,
+    "max_price": 417,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "長崎・兵庫産他洋にんじん【3本】1袋",
+    "display_name": "長崎・兵庫産他洋にんじん【3本】1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "長崎・兵庫産他洋にんじん【3本】1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-07-04",
+    "last_purchased": "2025-07-04",
+    "avg_price": 198,
+    "min_price": 198,
+    "max_price": 198,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "長崎産他メークイン1袋",
+    "display_name": "長崎産他メークイン1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "長崎産他メークイン1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-07-04",
+    "last_purchased": "2025-07-04",
+    "avg_price": 258,
+    "min_price": 258,
+    "max_price": 258,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "長野産他ひと株ブナしめじ1袋",
+    "display_name": "長野産他ひと株ブナしめじ1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "長野産他ひと株ブナしめじ1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-23",
+    "last_purchased": "2025-01-23",
+    "avg_price": 158,
+    "min_price": 158,
+    "max_price": 158,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "雪印メグミルク6Pチーズ102g",
+    "display_name": "雪印メグミルク6Pチーズ102g",
+    "brand": null,
+    "category": "乳製品",
+    "typical_weight": "102g",
+    "raw_names": [
+      "雪印メグミルク6Pチーズ102g[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-07",
+    "last_purchased": "2026-02-07",
+    "avg_price": 199,
+    "min_price": 199,
+    "max_price": 199,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "青ねぎ(カット)45g1パック",
+    "display_name": "青ねぎ(カット)45g1パック",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": "45g",
+    "raw_names": [
+      "青ねぎ(カット)45g1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-14",
+    "last_purchased": "2025-02-14",
+    "avg_price": 100,
+    "min_price": 100,
+    "max_price": 100,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "青ねぎ(カット)大パック80グラム",
+    "display_name": "青ねぎ(カット)大パック80グラム",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "青ねぎ(カット)大パック80グラム[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2025-05-23",
+    "avg_price": 158,
+    "min_price": 158,
+    "max_price": 158,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "食塩不使用釜揚げしらす30g(15g×2)1パック",
+    "display_name": "食塩不使用釜揚げしらす30g(15g×2)1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "30g",
+    "raw_names": [
+      "食塩不使用釜揚げしらす30g(15g×2)1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-11-13",
+    "last_purchased": "2025-11-13",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "高知産他にら1袋",
+    "display_name": "高知産他にら1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "高知産他にら1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-05-23",
+    "last_purchased": "2025-05-23",
+    "avg_price": 138,
+    "min_price": 138,
+    "max_price": 138,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "高知産他細ねぎ1袋",
+    "display_name": "高知産他細ねぎ1袋",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": null,
+    "raw_names": [
+      "高知産他細ねぎ1袋[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-20",
+    "last_purchased": "2025-03-20",
+    "avg_price": 100,
+    "min_price": 100,
+    "max_price": 100,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "鮮鼓堂無着色塩たらこ(切子)125g1パック",
+    "display_name": "鮮鼓堂無着色塩たらこ(切子)125g1パック",
+    "brand": null,
+    "category": "魚介類",
+    "typical_weight": "125g",
+    "raw_names": [
+      "鮮鼓堂無着色塩たらこ(切子)125g1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-02-07",
+    "last_purchased": "2025-02-07",
+    "avg_price": 398,
+    "min_price": 398,
+    "max_price": 398,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "鮮鼓堂鮮鼓堂塩たらこ(バラ子)PC80g1パック",
+    "display_name": "鮮鼓堂鮮鼓堂塩たらこ(バラ子)PC80g1パック",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "80g",
+    "raw_names": [
+      "鮮鼓堂鮮鼓堂塩たらこ(バラ子)PC80g1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2026-02-07",
+    "last_purchased": "2026-02-07",
+    "avg_price": 298,
+    "min_price": 298,
+    "max_price": 298,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "鹿児島産他スナップえんどう150ｇ入1パック",
+    "display_name": "鹿児島産他スナップえんどう150ｇ入1パック",
+    "brand": null,
+    "category": "野菜",
+    "typical_weight": "1パック",
+    "raw_names": [
+      "鹿児島産他スナップえんどう150ｇ入1パック[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-03-28",
+    "last_purchased": "2025-03-28",
+    "avg_price": 237,
+    "min_price": 237,
+    "max_price": 237,
+    "avg_purchase_interval_days": null
+  },
+  {
+    "product_id": "鹿児島県産さつまハーブもち豚こま切れ150g",
+    "display_name": "鹿児島県産さつまハーブもち豚こま切れ150g",
+    "brand": null,
+    "category": "肉類",
+    "typical_weight": "150g",
+    "raw_names": [
+      "鹿児島県産さつまハーブもち豚こま切れ150g(100g当たり178円)[外税8%]"
+    ],
+    "purchase_count": 1,
+    "total_quantity": 1,
+    "first_purchased": "2025-01-09",
+    "last_purchased": "2025-01-09",
+    "avg_price": 267,
+    "min_price": 267,
+    "max_price": 267,
+    "avg_purchase_interval_days": null
+  }
+]

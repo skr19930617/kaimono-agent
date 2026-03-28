@@ -18,6 +18,7 @@ import Container from "@mui/material/Container";
 
 const NAV_ITEMS = [
   { href: "/", label: "ダッシュボード" },
+  { href: "/products", label: "商品一覧" },
   { href: "/inventory", label: "在庫管理" },
   { href: "/shopping-list", label: "買い物リスト" },
   { href: "/history", label: "購入履歴" },

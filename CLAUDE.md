@@ -55,6 +55,8 @@ speckit コマンドは `/specflow` の中で自動的に呼ばれるが、個�
 ## Active Technologies
 - Python 3.x (PDF解析スクリプト), TypeScript 5.x (Webアプリ) + pdfplumber (PDF解析), Next.js 16.2 (App Router), React 19, Tailwind CSS 4 (001-grocery-inventory-app)
 - JSONファイル (output/orders.json, output/items.json, output/product_master.json, data/inventory.json) (001-grocery-inventory-app)
+- TypeScript 5.x（Next.js 16.2.1, React 19） + MUI 7.3.9（Material UI）, MUI Icons 7.3.9, Emotion 11.x (003-sortable-item-table)
+- JSONファイル（output/product_master.json）— 既存のファイルベースストレージ (003-sortable-item-table)
 
 ## Recent Changes
 - 001-grocery-inventory-app: Added Python 3.x (PDF解析スクリプト), TypeScript 5.x (Webアプリ) + pdfplumber (PDF解析), Next.js 16.2 (App Router), React 19, Tailwind CSS 4

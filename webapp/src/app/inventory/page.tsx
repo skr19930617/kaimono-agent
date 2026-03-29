@@ -1,6 +1,26 @@
 "use client";
 
 import { useEffect, useState, useCallback } from "react";
+import Box from "@mui/material/Box";
+import Typography from "@mui/material/Typography";
+import TextField from "@mui/material/TextField";
+import Select from "@mui/material/Select";
+import MenuItem from "@mui/material/MenuItem";
+import FormControl from "@mui/material/FormControl";
+import InputLabel from "@mui/material/InputLabel";
+import FormControlLabel from "@mui/material/FormControlLabel";
+import Checkbox from "@mui/material/Checkbox";
+import Table from "@mui/material/Table";
+import TableBody from "@mui/material/TableBody";
+import TableCell from "@mui/material/TableCell";
+import TableContainer from "@mui/material/TableContainer";
+import TableHead from "@mui/material/TableHead";
+import TableRow from "@mui/material/TableRow";
+import Paper from "@mui/material/Paper";
+import IconButton from "@mui/material/IconButton";
+import AddIcon from "@mui/icons-material/Add";
+import RemoveIcon from "@mui/icons-material/Remove";
+import Chip from "@mui/material/Chip";
 
 type Product = {
   product_id: string;
@@ -20,15 +40,24 @@ export default function InventoryPage() {
   const [search, setSearch] = useState("");
   const [categoryFilter, setCategoryFilter] = useState("all");
   const [showStockOnly, setShowStockOnly] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     Promise.all([
-      fetch("/api/products").then((r) => r.json()),
-      fetch("/api/inventory").then((r) => r.json()),
-    ]).then(([p, inv]) => {
-      setProducts(p);
-      setInventory(inv);
-    });
+      fetch("/api/products").then((r) => {
+        if (!r.ok) throw new Error("商品データの取得に失敗");
+        return r.json();
+      }),
+      fetch("/api/inventory").then((r) => {
+        if (!r.ok) throw new Error("在庫データの取得に失敗");
+        return r.json();
+      }),
+    ])
+      .then(([p, inv]) => {
+        setProducts(p);
+        setInventory(inv);
+      })
+      .catch((e) => setError(e.message));
   }, []);
 
   const updateQuantity = useCallback(
@@ -60,86 +89,114 @@ export default function InventoryPage() {
     return true;
   });
 
-  return (
-    <div className="space-y-4">
-      <h2 className="text-2xl font-bold">在庫管理</h2>
+  if (error) {
+    return (
+      <Box sx={{ p: 3 }}>
+        <Typography color="error">エラー: {error}</Typography>
+      </Box>
+    );
+  }
 
-      <div className="flex flex-wrap gap-3 items-center">
-        <input
-          type="text"
+  return (
+    <Box sx={{ p: { xs: 2, sm: 3 } }}>
+      <Typography variant="h5" gutterBottom fontWeight="bold">
+        在庫管理
+      </Typography>
+
+      <Box sx={{ display: "flex", flexWrap: "wrap", gap: 2, alignItems: "center", mb: 3 }}>
+        <TextField
+          size="small"
           placeholder="商品を検索..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
-          className="border border-gray-300 rounded-lg px-3 py-2 text-sm w-full sm:w-64"
+          sx={{ minWidth: 200 }}
         />
-        <select
-          value={categoryFilter}
-          onChange={(e) => setCategoryFilter(e.target.value)}
-          className="border border-gray-300 rounded-lg px-3 py-2 text-sm"
-        >
-          <option value="all">全カテゴリ</option>
-          {categories.map((c) => (
-            <option key={c} value={c}>{c}</option>
-          ))}
-        </select>
-        <label className="flex items-center gap-2 text-sm">
-          <input
-            type="checkbox"
-            checked={showStockOnly}
-            onChange={(e) => setShowStockOnly(e.target.checked)}
-          />
-          在庫ありのみ
-        </label>
-        <span className="text-sm text-gray-500">{filtered.length} 品目</span>
-      </div>
+        <FormControl size="small" sx={{ minWidth: 140 }}>
+          <InputLabel>カテゴリ</InputLabel>
+          <Select
+            value={categoryFilter}
+            label="カテゴリ"
+            onChange={(e) => setCategoryFilter(e.target.value)}
+          >
+            <MenuItem value="all">全カテゴリ</MenuItem>
+            {categories.map((c) => (
+              <MenuItem key={c} value={c}>{c}</MenuItem>
+            ))}
+          </Select>
+        </FormControl>
+        <FormControlLabel
+          control={
+            <Checkbox
+              checked={showStockOnly}
+              onChange={(e) => setShowStockOnly(e.target.checked)}
+              size="small"
+            />
+          }
+          label="在庫ありのみ"
+        />
+        <Chip label={`${filtered.length} 品目`} variant="outlined" size="small" />
+      </Box>
 
-      <div className="bg-white rounded-lg border border-gray-200 overflow-hidden">
-        <table className="w-full text-sm">
-          <thead className="bg-gray-50 border-b border-gray-200">
-            <tr>
-              <th className="text-left px-3 sm:px-4 py-2">商品名</th>
-              <th className="text-left px-4 py-2 w-24 hidden sm:table-cell">カテゴリ</th>
-              <th className="text-center px-4 py-2 w-20 hidden md:table-cell">購入回数</th>
-              <th className="text-center px-3 sm:px-4 py-2 w-28 sm:w-32">在庫数</th>
-            </tr>
-          </thead>
-          <tbody>
+      <TableContainer component={Paper} variant="outlined">
+        <Table size="small">
+          <TableHead>
+            <TableRow>
+              <TableCell>商品名</TableCell>
+              <TableCell sx={{ display: { xs: "none", sm: "table-cell" } }}>カテゴリ</TableCell>
+              <TableCell align="center" sx={{ display: { xs: "none", md: "table-cell" } }}>購入回数</TableCell>
+              <TableCell align="center" sx={{ width: 140 }}>在庫数</TableCell>
+            </TableRow>
+          </TableHead>
+          <TableBody>
             {filtered.map((p) => {
               const qty = inventory[p.product_id]?.quantity ?? 0;
               return (
-                <tr key={p.product_id} className="border-b border-gray-100 hover:bg-gray-50">
-                  <td className="px-3 sm:px-4 py-2">
-                    <div className="font-medium">{p.display_name}</div>
-                    <div className="flex gap-2 text-xs text-gray-400">
-                      {p.brand && <span>{p.brand}</span>}
-                      <span className="sm:hidden">{p.category}</span>
-                    </div>
-                  </td>
-                  <td className="px-4 py-2 text-xs text-gray-500 hidden sm:table-cell">{p.category}</td>
-                  <td className="px-4 py-2 text-center text-gray-500 hidden md:table-cell">{p.purchase_count}</td>
-                  <td className="px-3 sm:px-4 py-2">
-                    <div className="flex items-center justify-center gap-2">
-                      <button
+                <TableRow key={p.product_id} hover>
+                  <TableCell>
+                    <Typography variant="body2" fontWeight={500}>
+                      {p.display_name}
+                    </Typography>
+                    <Typography variant="caption" color="text.secondary">
+                      {p.brand && `${p.brand} `}
+                      <Box component="span" sx={{ display: { sm: "none" } }}>
+                        {p.category}
+                      </Box>
+                    </Typography>
+                  </TableCell>
+                  <TableCell sx={{ display: { xs: "none", sm: "table-cell" } }}>
+                    <Typography variant="caption" color="text.secondary">
+                      {p.category}
+                    </Typography>
+                  </TableCell>
+                  <TableCell align="center" sx={{ display: { xs: "none", md: "table-cell" } }}>
+                    {p.purchase_count}
+                  </TableCell>
+                  <TableCell align="center">
+                    <Box sx={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 0.5 }}>
+                      <IconButton
+                        size="small"
                         onClick={() => updateQuantity(p.product_id, Math.max(0, qty - 1))}
-                        className="w-8 h-8 sm:w-7 sm:h-7 rounded bg-gray-200 hover:bg-gray-300 text-sm font-bold active:bg-gray-400"
                       >
-                        -
-                      </button>
-                      <span className="w-8 text-center font-mono">{qty}</span>
-                      <button
+                        <RemoveIcon fontSize="small" />
+                      </IconButton>
+                      <Typography variant="body2" sx={{ minWidth: 24, textAlign: "center", fontFamily: "monospace" }}>
+                        {qty}
+                      </Typography>
+                      <IconButton
+                        size="small"
+                        color="primary"
                         onClick={() => updateQuantity(p.product_id, qty + 1)}
-                        className="w-8 h-8 sm:w-7 sm:h-7 rounded bg-blue-100 hover:bg-blue-200 text-blue-700 text-sm font-bold active:bg-blue-300"
                       >
-                        +
-                      </button>
-                    </div>
-                  </td>
-                </tr>
+                        <AddIcon fontSize="small" />
+                      </IconButton>
+                    </Box>
+                  </TableCell>
+                </TableRow>
               );
             })}
-          </tbody>
-        </table>
-      </div>
-    </div>
+          </TableBody>
+        </Table>
+      </TableContainer>
+    </Box>
   );
 }

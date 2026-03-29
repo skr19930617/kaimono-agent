@@ -1,6 +1,20 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Box from "@mui/material/Box";
+import Typography from "@mui/material/Typography";
+import Card from "@mui/material/Card";
+import CardContent from "@mui/material/CardContent";
+import Grid from "@mui/material/Grid";
+import Tab from "@mui/material/Tab";
+import Tabs from "@mui/material/Tabs";
+import Table from "@mui/material/Table";
+import TableBody from "@mui/material/TableBody";
+import TableCell from "@mui/material/TableCell";
+import TableContainer from "@mui/material/TableContainer";
+import TableHead from "@mui/material/TableHead";
+import TableRow from "@mui/material/TableRow";
+import Paper from "@mui/material/Paper";
 
 type Order = {
   order_id: string;
@@ -26,127 +40,165 @@ type Product = {
 export default function HistoryPage() {
   const [orders, setOrders] = useState<Order[]>([]);
   const [products, setProducts] = useState<Product[]>([]);
-  const [tab, setTab] = useState<"orders" | "products">("orders");
+  const [tab, setTab] = useState(0);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     fetch("/api/products")
-      .then((r) => r.json())
-      .then(setProducts);
+      .then((r) => {
+        if (!r.ok) throw new Error("商品データの取得に失敗");
+        return r.json();
+      })
+      .then(setProducts)
+      .catch((e) => setError(e.message));
   }, []);
 
   useEffect(() => {
     fetch("/api/orders")
-      .then((r) => r.json())
-      .then((o) => setOrders(o.sort((a: Order, b: Order) => b.date.localeCompare(a.date))));
+      .then((r) => {
+        if (!r.ok) throw new Error("注文データの取得に失敗");
+        return r.json();
+      })
+      .then((o) => setOrders(o.sort((a: Order, b: Order) => b.date.localeCompare(a.date))))
+      .catch((e) => setError(e.message));
   }, []);
 
   const totalSpent = orders.reduce((s, o) => s + o.total, 0);
   const avgPerOrder = orders.length ? Math.round(totalSpent / orders.length) : 0;
 
+  if (error) {
+    return (
+      <Box sx={{ p: 3 }}>
+        <Typography color="error">エラー: {error}</Typography>
+      </Box>
+    );
+  }
+
   return (
-    <div className="space-y-4">
-      <h2 className="text-2xl font-bold">購入履歴</h2>
+    <Box sx={{ p: { xs: 2, sm: 3 } }}>
+      <Typography variant="h5" gutterBottom fontWeight="bold">
+        購入履歴
+      </Typography>
 
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <div className="bg-white rounded-lg p-4 border border-gray-200">
-          <div className="text-sm text-gray-500">総注文数</div>
-          <div className="text-3xl font-bold">{orders.length}</div>
-        </div>
-        <div className="bg-white rounded-lg p-4 border border-gray-200">
-          <div className="text-sm text-gray-500">総支出</div>
-          <div className="text-3xl font-bold">¥{totalSpent.toLocaleString()}</div>
-        </div>
-        <div className="bg-white rounded-lg p-4 border border-gray-200">
-          <div className="text-sm text-gray-500">平均注文額</div>
-          <div className="text-3xl font-bold">¥{avgPerOrder.toLocaleString()}</div>
-        </div>
-      </div>
+      <Grid container spacing={2} sx={{ mb: 3 }}>
+        <Grid size={{ xs: 12, sm: 4 }}>
+          <Card>
+            <CardContent>
+              <Typography color="text.secondary" variant="body2">
+                総注文数
+              </Typography>
+              <Typography variant="h4" fontWeight="bold">
+                {orders.length}
+              </Typography>
+            </CardContent>
+          </Card>
+        </Grid>
+        <Grid size={{ xs: 12, sm: 4 }}>
+          <Card>
+            <CardContent>
+              <Typography color="text.secondary" variant="body2">
+                総支出
+              </Typography>
+              <Typography variant="h4" fontWeight="bold">
+                ¥{totalSpent.toLocaleString()}
+              </Typography>
+            </CardContent>
+          </Card>
+        </Grid>
+        <Grid size={{ xs: 12, sm: 4 }}>
+          <Card>
+            <CardContent>
+              <Typography color="text.secondary" variant="body2">
+                平均注文額
+              </Typography>
+              <Typography variant="h4" fontWeight="bold">
+                ¥{avgPerOrder.toLocaleString()}
+              </Typography>
+            </CardContent>
+          </Card>
+        </Grid>
+      </Grid>
 
-      <div className="flex gap-2">
-        <button
-          onClick={() => setTab("orders")}
-          className={`px-4 py-2 rounded-lg text-sm ${
-            tab === "orders"
-              ? "bg-blue-600 text-white"
-              : "bg-gray-200 text-gray-700 hover:bg-gray-300"
-          }`}
-        >
-          注文一覧
-        </button>
-        <button
-          onClick={() => setTab("products")}
-          className={`px-4 py-2 rounded-lg text-sm ${
-            tab === "products"
-              ? "bg-blue-600 text-white"
-              : "bg-gray-200 text-gray-700 hover:bg-gray-300"
-          }`}
-        >
-          商品別頻度
-        </button>
-      </div>
+      <Tabs value={tab} onChange={(_e, v) => setTab(v)} sx={{ mb: 2 }}>
+        <Tab label="注文一覧" />
+        <Tab label="商品別頻度" />
+      </Tabs>
 
-      {tab === "orders" && (
-        <div className="bg-white rounded-lg border border-gray-200 overflow-hidden">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50 border-b border-gray-200">
-              <tr>
-                <th className="text-left px-3 sm:px-4 py-2">日付</th>
-                <th className="text-left px-4 py-2 hidden sm:table-cell">注文番号</th>
-                <th className="text-center px-3 sm:px-4 py-2">品目数</th>
-                <th className="text-right px-3 sm:px-4 py-2">合計</th>
-              </tr>
-            </thead>
-            <tbody>
+      {tab === 0 && (
+        <TableContainer component={Paper} variant="outlined">
+          <Table size="small">
+            <TableHead>
+              <TableRow>
+                <TableCell>日付</TableCell>
+                <TableCell sx={{ display: { xs: "none", sm: "table-cell" } }}>注文番号</TableCell>
+                <TableCell align="center">品目数</TableCell>
+                <TableCell align="right">合計</TableCell>
+              </TableRow>
+            </TableHead>
+            <TableBody>
               {orders.map((o) => (
-                <tr key={o.order_id} className="border-b border-gray-100 hover:bg-gray-50">
-                  <td className="px-3 sm:px-4 py-2">{o.date}</td>
-                  <td className="px-4 py-2 font-mono text-xs text-gray-500 hidden sm:table-cell">{o.order_id}</td>
-                  <td className="px-3 sm:px-4 py-2 text-center">{o.item_count}</td>
-                  <td className="px-3 sm:px-4 py-2 text-right">¥{o.total.toLocaleString()}</td>
-                </tr>
+                <TableRow key={o.order_id} hover>
+                  <TableCell>{o.date}</TableCell>
+                  <TableCell
+                    sx={{
+                      display: { xs: "none", sm: "table-cell" },
+                      fontFamily: "monospace",
+                      fontSize: "0.75rem",
+                      color: "text.secondary",
+                    }}
+                  >
+                    {o.order_id}
+                  </TableCell>
+                  <TableCell align="center">{o.item_count}</TableCell>
+                  <TableCell align="right">¥{o.total.toLocaleString()}</TableCell>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
-        </div>
+            </TableBody>
+          </Table>
+        </TableContainer>
       )}
 
-      {tab === "products" && (
-        <div className="bg-white rounded-lg border border-gray-200 overflow-hidden">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50 border-b border-gray-200">
-              <tr>
-                <th className="text-left px-3 sm:px-4 py-2">商品名</th>
-                <th className="text-left px-4 py-2 w-24 hidden sm:table-cell">カテゴリ</th>
-                <th className="text-center px-3 sm:px-4 py-2 w-16">回数</th>
-                <th className="text-right px-3 sm:px-4 py-2 w-20 hidden sm:table-cell">平均価格</th>
-                <th className="text-right px-4 py-2 w-24 hidden md:table-cell">購入間隔</th>
-              </tr>
-            </thead>
-            <tbody>
+      {tab === 1 && (
+        <TableContainer component={Paper} variant="outlined">
+          <Table size="small">
+            <TableHead>
+              <TableRow>
+                <TableCell>商品名</TableCell>
+                <TableCell sx={{ display: { xs: "none", sm: "table-cell" } }}>カテゴリ</TableCell>
+                <TableCell align="center">回数</TableCell>
+                <TableCell align="right" sx={{ display: { xs: "none", sm: "table-cell" } }}>平均価格</TableCell>
+                <TableCell align="right" sx={{ display: { xs: "none", md: "table-cell" } }}>購入間隔</TableCell>
+              </TableRow>
+            </TableHead>
+            <TableBody>
               {products.map((p) => (
-                <tr key={p.product_id} className="border-b border-gray-100 hover:bg-gray-50">
-                  <td className="px-3 sm:px-4 py-2">
-                    <div className="font-medium">{p.display_name}</div>
-                    <div className="text-xs text-gray-400">
-                      <span className="sm:hidden">{p.category}</span>
-                    </div>
-                  </td>
-                  <td className="px-4 py-2 text-xs text-gray-500 hidden sm:table-cell">{p.category}</td>
-                  <td className="px-3 sm:px-4 py-2 text-center">{p.purchase_count}</td>
-                  <td className="px-3 sm:px-4 py-2 text-right hidden sm:table-cell">
+                <TableRow key={p.product_id} hover>
+                  <TableCell>
+                    <Typography variant="body2" fontWeight={500}>
+                      {p.display_name}
+                    </Typography>
+                    <Typography variant="caption" color="text.secondary" sx={{ display: { sm: "none" } }}>
+                      {p.category}
+                    </Typography>
+                  </TableCell>
+                  <TableCell sx={{ display: { xs: "none", sm: "table-cell" } }}>
+                    <Typography variant="caption" color="text.secondary">
+                      {p.category}
+                    </Typography>
+                  </TableCell>
+                  <TableCell align="center">{p.purchase_count}</TableCell>
+                  <TableCell align="right" sx={{ display: { xs: "none", sm: "table-cell" } }}>
                     {p.avg_price ? `¥${p.avg_price.toLocaleString()}` : "-"}
-                  </td>
-                  <td className="px-4 py-2 text-right text-gray-500 hidden md:table-cell">
-                    {p.avg_purchase_interval_days
-                      ? `${p.avg_purchase_interval_days}日`
-                      : "-"}
-                  </td>
-                </tr>
+                  </TableCell>
+                  <TableCell align="right" sx={{ display: { xs: "none", md: "table-cell" } }}>
+                    {p.avg_purchase_interval_days ? `${p.avg_purchase_interval_days}日` : "-"}
+                  </TableCell>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
-        </div>
+            </TableBody>
+          </Table>
+        </TableContainer>
       )}
-    </div>
+    </Box>
   );
 }

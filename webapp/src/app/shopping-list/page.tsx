@@ -1,6 +1,19 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Box from "@mui/material/Box";
+import Typography from "@mui/material/Typography";
+import Button from "@mui/material/Button";
+import Card from "@mui/material/Card";
+import CardContent from "@mui/material/CardContent";
+import Select from "@mui/material/Select";
+import MenuItem from "@mui/material/MenuItem";
+import FormControl from "@mui/material/FormControl";
+import InputLabel from "@mui/material/InputLabel";
+import Checkbox from "@mui/material/Checkbox";
+import Chip from "@mui/material/Chip";
+import CircularProgress from "@mui/material/CircularProgress";
+import Divider from "@mui/material/Divider";
 
 type ShoppingItem = {
   product_id: string;
@@ -26,14 +39,22 @@ export default function ShoppingListPage() {
   const [list, setList] = useState<ShoppingList | null>(null);
   const [checked, setChecked] = useState<Set<string>>(new Set());
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
   const fetchList = async (d: number) => {
     setLoading(true);
-    const res = await fetch(`/api/shopping-list?days=${d}`);
-    const data = await res.json();
-    setList(data);
-    setChecked(new Set());
-    setLoading(false);
+    setError(null);
+    try {
+      const res = await fetch(`/api/shopping-list?days=${d}`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      setList(data);
+      setChecked(new Set());
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "取得に失敗しました");
+    } finally {
+      setLoading(false);
+    }
   };
 
   useEffect(() => {
@@ -59,98 +80,117 @@ export default function ShoppingListPage() {
   );
 
   return (
-    <div className="space-y-4">
-      <h2 className="text-2xl font-bold">買い物リスト</h2>
+    <Box sx={{ p: { xs: 2, sm: 3 } }}>
+      <Typography variant="h5" gutterBottom fontWeight="bold">
+        買い物リスト
+      </Typography>
 
-      <div className="flex flex-wrap items-center gap-3">
-        <label className="text-sm font-medium">期間:</label>
-        <select
-          value={days}
-          onChange={(e) => setDays(Number(e.target.value))}
-          className="border border-gray-300 rounded-lg px-3 py-2 text-sm"
-        >
-          <option value={3}>3日分</option>
-          <option value={5}>5日分</option>
-          <option value={7}>7日分</option>
-          <option value={10}>10日分</option>
-          <option value={14}>14日分</option>
-        </select>
-        <button
-          onClick={() => fetchList(days)}
-          className="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 text-sm active:bg-green-800"
-        >
+      <Box sx={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 2, mb: 3 }}>
+        <FormControl size="small" sx={{ minWidth: 120 }}>
+          <InputLabel>期間</InputLabel>
+          <Select
+            value={days}
+            label="期間"
+            onChange={(e) => setDays(Number(e.target.value))}
+          >
+            <MenuItem value={3}>3日分</MenuItem>
+            <MenuItem value={5}>5日分</MenuItem>
+            <MenuItem value={7}>7日分</MenuItem>
+            <MenuItem value={10}>10日分</MenuItem>
+            <MenuItem value={14}>14日分</MenuItem>
+          </Select>
+        </FormControl>
+        <Button variant="contained" color="success" onClick={() => fetchList(days)}>
           リスト生成
-        </button>
+        </Button>
         {list && (
-          <span className="text-sm text-gray-500">
-            {list.total_items} 品目 / 推定 ¥{list.total_estimated_price.toLocaleString()}
-          </span>
+          <Chip
+            label={`${list.total_items} 品目 / 推定 ¥${list.total_estimated_price.toLocaleString()}`}
+            variant="outlined"
+          />
         )}
-      </div>
+      </Box>
 
-      {loading && <div className="text-gray-500">生成中...</div>}
+      {error && (
+        <Typography color="error" sx={{ mb: 2 }}>
+          エラー: {error}
+        </Typography>
+      )}
+
+      {loading && (
+        <Box sx={{ display: "flex", justifyContent: "center", py: 4 }}>
+          <CircularProgress />
+        </Box>
+      )}
 
       {grouped && (
-        <div className="space-y-4">
+        <Box sx={{ display: "flex", flexDirection: "column", gap: 2 }}>
           {Object.entries(grouped)
             .sort(([a], [b]) => a.localeCompare(b))
             .map(([category, items]) => (
-              <div key={category} className="bg-white rounded-lg border border-gray-200">
-                <div className="bg-gray-50 px-4 py-2 border-b border-gray-200 font-bold text-sm">
-                  {category}
-                  <span className="text-gray-400 font-normal ml-2">
-                    ({items.length}品目)
-                  </span>
-                </div>
-                <div className="divide-y divide-gray-100">
+              <Card key={category} variant="outlined">
+                <CardContent sx={{ pb: "8px !important" }}>
+                  <Typography variant="subtitle2" fontWeight="bold" gutterBottom>
+                    {category}
+                    <Typography component="span" variant="caption" color="text.secondary" sx={{ ml: 1 }}>
+                      ({items.length}品目)
+                    </Typography>
+                  </Typography>
+                  <Divider />
                   {items.map((item) => (
-                    <div
+                    <Box
                       key={item.product_id}
-                      className={`px-3 sm:px-4 py-3 flex items-center gap-3 ${
-                        checked.has(item.product_id) ? "bg-green-50 opacity-60" : ""
-                      }`}
+                      sx={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: 1,
+                        py: 1,
+                        opacity: checked.has(item.product_id) ? 0.5 : 1,
+                        bgcolor: checked.has(item.product_id) ? "success.light" : "transparent",
+                      }}
                     >
-                      <input
-                        type="checkbox"
+                      <Checkbox
                         checked={checked.has(item.product_id)}
                         onChange={() => toggleCheck(item.product_id)}
-                        className="w-5 h-5 sm:w-4 sm:h-4 shrink-0"
+                        size="small"
                       />
-                      <div className="flex-1 min-w-0">
-                        <div
-                          className={`font-medium text-sm ${
-                            checked.has(item.product_id) ? "line-through" : ""
-                          }`}
+                      <Box sx={{ flex: 1, minWidth: 0 }}>
+                        <Typography
+                          variant="body2"
+                          fontWeight={500}
+                          sx={{
+                            textDecoration: checked.has(item.product_id) ? "line-through" : "none",
+                          }}
                         >
                           {item.display_name}
-                        </div>
-                        <div className="text-xs text-gray-400 truncate">
+                        </Typography>
+                        <Typography variant="caption" color="text.secondary" noWrap>
                           {item.raw_names[0]}
-                        </div>
-                      </div>
-                      <div className="text-right whitespace-nowrap">
-                        <div className="text-sm font-mono">
+                        </Typography>
+                      </Box>
+                      <Box sx={{ textAlign: "right", whiteSpace: "nowrap" }}>
+                        <Typography variant="body2" fontFamily="monospace">
                           x{item.needed_quantity}
-                        </div>
+                        </Typography>
                         {item.estimated_price && (
-                          <div className="text-xs text-gray-400">
+                          <Typography variant="caption" color="text.secondary">
                             ~¥{item.estimated_price.toLocaleString()}
-                          </div>
+                          </Typography>
                         )}
-                      </div>
-                    </div>
+                      </Box>
+                    </Box>
                   ))}
-                </div>
-              </div>
+                </CardContent>
+              </Card>
             ))}
-        </div>
+        </Box>
       )}
 
       {list && list.items.length === 0 && (
-        <div className="text-gray-500 text-center py-8">
+        <Typography color="text.secondary" sx={{ textAlign: "center", py: 4 }}>
           在庫が十分です。買い足す必要はありません。
-        </div>
+        </Typography>
       )}
-    </div>
+    </Box>
   );
 }
